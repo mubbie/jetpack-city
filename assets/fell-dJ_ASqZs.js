@@ -1,0 +1,1 @@
+function e(e,t){let{trees:n,posts:r}=e,i=new Set(t),a=(e,n)=>{let r=new Float32Array(t.length*n);return t.forEach((t,i)=>r.set(e.subarray(t*n,t*n+n),i*n)),r};for(let e=0;e<n.length/6;e++)if(!i.has(e))for(let t=0;t<r.length;t+=4)Math.hypot(r[t]-n[e*6],r[t+1]-n[e*6+2])<.1&&(r[t]=1e9);e.forms&&=a(e.forms,4),e.groves&&=a(e.groves,2),e.trees=a(n,6)}export{e as t};

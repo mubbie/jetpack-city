@@ -1,0 +1,17 @@
+import{$n as e,Et as t,T as n,Ut as r,Wt as i,Y as a,_r as o,i as s,jt as c,n as l,r as u,y as d}from"./models-Db9SH5-L.js";import{a as f,c as p,l as m,m as h,r as g,s as _}from"./kit-Di0a4wYI.js";var v=Math.PI*2,y=.68;function b(t){let n=743,s=()=>(n=Math.imul(1664525,n)+0x3c6ef35f>>>0)/4294967296,c=[],l=[];for(let e=0;e<48;e++){let t=v*e/48,n=Math.cos(t),r=Math.sin(t);for(let i of[!0,!1]){if(i&&e%2)continue;let a=i?2.9:7.57,o=i?7.6+1.9*Math.cos(4*t):1.15+.54*Math.cos(8*t);for(let e=0;e<(i?570:150);e++){let e=i?2.7:-2.25,t=s()**2*(i?1.64:.41),u=v*s();c.push(a*r,.7200000000000001,a*n),l.push(e*r+t*Math.sin(u),Math.sqrt(19.62*o*(.86+.2*s())),e*n+t*Math.cos(u),s())}}}let u=new d,f=new i({size:.152,opacity:.63,transparent:!0,depthWrite:!1});return u.setAttribute(`position`,new a(c,3)),u.setAttribute(`flight`,new a(l,4)),u.boundingSphere=new e(new o(0,4,0),10),f.onBeforeCompile=e=>{e.uniforms.seconds=t,e.vertexShader=`attribute vec4 flight; uniform float seconds; varying float mist;
+`+e.vertexShader.replace(`#include <begin_vertex>`,`
+        float f = fract(flight.w + seconds * 4.905 / flight.y);
+        mist = 1.-.48*f;
+        vec3 transformed = position + vec3(f*flight.x, f*(1.-f)*flight.y*flight.y/4.905, f*flight.z);`).replace(`#include <fog_vertex>`,`gl_PointSize = clamp(gl_PointSize*(.8+fract(flight.w*78.)), 1., 7.);
+#include <fog_vertex>`),e.fragmentShader=`varying float mist;
+`+e.fragmentShader.replace(`#include <color_fragment>`,`diffuseColor.a *= mist*(1.-smoothstep(.09,.5,length(gl_PointCoord-.5)));`)},new r(u,f)}var x=[{name:`Hart Plaza`,lat:42.3271142,lon:-83.0440815,body:[Array.from({length:40},(e,t)=>[9*Math.cos(t*Math.PI/20),9*Math.sin(t*Math.PI/20)])],frontage:{width:0,noParking:0,free:[[0,0,10]],level:[0,0,9,9],lights:[[7,0],[-7,0],[0,7],[0,-7]].map(([e,t])=>[e,1.6,t,38,10,0,0,.24,.68,1])},build:function(){let e={value:0},r=b(e),i=e=>Array.from({length:e},(t,n)=>({turn:n*v/e})),a=m([_([[9.45,-.65],[9.45,.11],[9.34,.17],[8.9,.17],[8.9,.58]],2435632,96),_([[8.9,.58],[9,.64],[9,.77],[8.94,.81],[8.22,.81],[8.16,.75],[8.16,.42]],4342855,96),...g(s([u(l(.02,.06,.73,0,.783,8.58),1317149),u(l(.02,.38,.04,0,.37,8.89),1184790)]),i(48))],`stone`),o=m([_([[8.92,.55],[8.92,.6]],9673633,96),...[2.9,7.57].flatMap((e,t)=>g(_([[.12,.64],[.12,.7],[.065,.75],[0,.75]],8950681,8).translate(0,0,e),i(t?48:24)))],`steel`),d=p([_([[8.91,.28],[8.91,.31]],6388620,96),_([[7.99,.69],[7.9,.69]],8965597,96)],5425918),h=new c({color:4618114,roughness:.22,emissive:2202574}),x=new t(new n(8.25,96).rotateX(-Math.PI/2).translate(0,y,0),h);h.onBeforeCompile=t=>{t.uniforms.seconds=e,t.vertexShader=`varying vec2 p;
+`+t.vertexShader.replace(`#include <begin_vertex>`,`#include <begin_vertex>
+p = position.xz;`),t.fragmentShader=`varying vec2 p; uniform float seconds;
+`+t.fragmentShader.replace(`#include <normal_fragment_maps>`,`
+      float r = length(p), t = seconds*3.;
+      vec2 ripple = .08*sin(p*7.+t+sin(11.*p.yx-t))+.06*sin(19.*p.yx+t+sin(p*14.+t));
+      float wave = sin(15.*r-t+7.*ripple.x);
+      normal = normalize(normal+mat3(viewMatrix)*vec3(ripple.x,.0,ripple.y));
+      float foam = 1.-smoothstep(.0,.83,abs(r-5.43)+ripple.x);
+      totalEmissiveRadiance *= .25+.75*foam+.15*wave;
+      totalEmissiveRadiance += vec3(.7,.92,1.)*(foam*(.4+.16*wave)+smoothstep(.11,.14,ripple.y));`)};let S=f(a,o,x,d,r);return S.userData.flow=(t,n)=>{e.value=t,h.emissiveIntensity=.65*n,r.material.color.setRGB(2.2-1.95*n,2.35-1.42*n,2.4-.55*n)},S},move(e,t,n){e.userData.flow(t,n),h(e,n,1.8)}}];export{x as default};

@@ -1,0 +1,1037 @@
+Jetpack City uses the work of others. Their terms:
+
+PEOPLE
+From the Microsoft Rocketbox avatar library, https://github.com/microsoft/Microsoft-Rocketbox, made smaller and merged for this game.
+One of these people also serves as the armature under the bronze guitarist on Broadway.
+
+MIT License
+
+Copyright (c) 2020 Microsoft
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+VEHICLES
+From Gazebo Fuel, https://app.gazebosim.org/fuel, by Open Robotics; rounded off, repainted and without badges.
+Hatchback, Prius Hybrid, Pickup, SUV, Bus, Ambulance, Fire truck: public domain (CC0 1.0).
+TruckBox: Creative Commons Attribution 4.0 International, https://creativecommons.org/licenses/by/4.0/
+
+SURFACES
+From Poly Haven, https://polyhaven.com: public domain (CC0 1.0).
+Grass004 from ambientCG, https://ambientcg.com: public domain (CC0 1.0).
+
+TREES OF SEATTLE
+Where they stand, how tall and wide they are and their species. Two open map layers of the City of Seattle, https://data-seattlecitygis.opendata.arcgis.com, put together and made smaller for this game:
+Seattle Tree Canopy 2021 Tree Crowns, by the University of Vermont Spatial Analysis Laboratory for the City of Seattle Office of Sustainability & Environment. "This item is meant for public access and use."
+SDOT Trees (Active), by the City of Seattle, Seattle Department of Transportation.
+They are published for public access and use; no formal licence is stated.
+Neither the City of Seattle nor the University of Vermont makes any representation or warranty as to the accuracy of the data.
+
+PLANTS
+Needles, fern and bark from Poly Haven, https://polyhaven.com (fir_tree_01, fern_02, bark_brown_02, bark_platanus, japanese_cedar_bark, sakura_bark, moss_wood): public domain (CC0 1.0).
+Leaves from ambientCG, https://ambientcg.com (LeafSet010, LeafSet022, LeafSet024): public domain (CC0 1.0).
+
+BUS STOPS AND STREET CORNERS OF SEATTLE
+Where buses and streetcars stop, and the corners their lines pass. Two open map layers of the City of Seattle, https://data-seattlecitygis.opendata.arcgis.com, of which this game keeps only the places:
+SDOT Street Signs (the signs at bus stops) and Traffic Signal Assemblies (Active), by the City of Seattle, Seattle Department of Transportation.
+City of Seattle open data, published for public access and use, no formal licence stated.
+The City of Seattle makes no representation or warranty as to the accuracy of the data.
+
+BALLARD LOCKS
+Outlines © OpenStreetMap contributors, https://www.openstreetmap.org/copyright (ODbL).
+Elevations (NAVD 88) from the U.S. Geological Survey, https://www.usgs.gov/3d-elevation-program, in the public domain.
+
+WALLS AND MOUNTAINS OF SEATTLE
+Where retaining walls stand, what they are made of and how high they are: Retaining Walls, by the City of Seattle, Seattle Department of Transportation, https://data-seattlecitygis.opendata.arcgis.com, made smaller for this game. The City of Seattle makes no representation or warranty as to the accuracy of the data.
+The shape of the mountains around the city was worked out from the Terrain Tiles on AWS, https://registry.opendata.aws/terrain-tiles, with data of the U.S. Geological Survey among others.
+
+FREEWAYS OF SEATTLE
+How many lanes the freeways, trunk roads and ramps have, which of them are for carpools or leave, and where the exits lead: © OpenStreetMap contributors, https://www.openstreetmap.org/copyright, made smaller for this game.
+The file seattle/lanes.bin and the list of signs in src/worker/gantries.ts are made from it and are under the same licence, the Open Database License (ODbL) 1.0, https://opendatacommons.org/licenses/odbl/1-0/.
+
+FRONTS AND SIGNS OF SEATTLE
+What the walls of well known buildings are made of, how many storeys they have, and what their signs say and look like was noted down by looking at public pages: the landmark reports and historic sites survey of the City of Seattle, the National Park Service, Wikimedia Commons, local history societies, the pages of the places themselves, and photos on news, travel and property sites. Every entry names its page in tools/seattle/book. The game keeps only these facts and draws everything itself. No picture was copied. Names belong to their owners, who have nothing to do with this game.
+
+PUBLIC ART
+Some landmarks are modelled by hand after works of art that stand in public places, among them the Fremont Troll, the Jimi Hendrix statue, Rachel the Piggy Bank, Hammering Man, Waiting for the Interurban and Cloud Gate.
+The rights in the originals belong to their artists, who have nothing to do with this game. The MIT License of this project does not cover those works.
+If you hold the rights to one of them and want it changed or removed, please open an issue at https://github.com/dannomayernotabot/jetpack-city/issues.
+
+STREET DISTRICTS
+Code-Point Open, October 2026. Contains Ordnance Survey data © Crown copyright and database right 2026. Contains Royal Mail data © Royal Mail copyright and database right 2026. Contains National Statistics data © Crown copyright and database right 2026. Open Government Licence v3.0
+https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/
+Arrondissements, Ville de Paris, Direction de l'Urbanisme, opendata.paris.fr, Open Database License (ODbL) 1.0
+The Paris district table is also under ODbL 1.0, https://opendatacommons.org/licenses/odbl/1-0/
+
+STREET NAME SIGNS
+sheetmetalsigns
+MIT License
+
+Copyright (c) 2026 andyszy
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+ARCHIVO-NARROW
+Copyright 2019 The Archivo Narrow Project Authors (https://github.com/Omnibus-Type/ArchivoNarrow) ArchivoNarrow-Italic[wght].ttf: Copyright 2019 The Archivo Narrow Project Authors (https://github.com/Omnibus-Type/ArchivoNarrow)
+
+This Font Software is licensed under the SIL Open Font License, Version 1.1.
+This license is copied below, and is also available with a FAQ at:
+http://scripts.sil.org/OFL
+
+
+-----------------------------------------------------------
+SIL OPEN FONT LICENSE Version 1.1 - 26 February 2007
+-----------------------------------------------------------
+
+PREAMBLE
+The goals of the Open Font License (OFL) are to stimulate worldwide
+development of collaborative font projects, to support the font creation
+efforts of academic and linguistic communities, and to provide a free and
+open framework in which fonts may be shared and improved in partnership
+with others.
+
+The OFL allows the licensed fonts to be used, studied, modified and
+redistributed freely as long as they are not sold by themselves. The
+fonts, including any derivative works, can be bundled, embedded,
+redistributed and/or sold with any software provided that any reserved
+names are not used by derivative works. The fonts and derivatives,
+however, cannot be released under any other type of license. The
+requirement for fonts to remain under this license does not apply
+to any document created using the fonts or their derivatives.
+
+DEFINITIONS
+"Font Software" refers to the set of files released by the Copyright
+Holder(s) under this license and clearly marked as such. This may
+include source files, build scripts and documentation.
+
+"Reserved Font Name" refers to any names specified as such after the
+copyright statement(s).
+
+"Original Version" refers to the collection of Font Software components as
+distributed by the Copyright Holder(s).
+
+"Modified Version" refers to any derivative made by adding to, deleting,
+or substituting -- in part or in whole -- any of the components of the
+Original Version, by changing formats or by porting the Font Software to a
+new environment.
+
+"Author" refers to any designer, engineer, programmer, technical
+writer or other person who contributed to the Font Software.
+
+PERMISSION & CONDITIONS
+Permission is hereby granted, free of charge, to any person obtaining
+a copy of the Font Software, to use, study, copy, merge, embed, modify,
+redistribute, and sell modified and unmodified copies of the Font
+Software, subject to the following conditions:
+
+1) Neither the Font Software nor any of its individual components,
+in Original or Modified Versions, may be sold by itself.
+
+2) Original or Modified Versions of the Font Software may be bundled,
+redistributed and/or sold with any software, provided that each copy
+contains the above copyright notice and this license. These can be
+included either as stand-alone text files, human-readable headers or
+in the appropriate machine-readable metadata fields within text or
+binary files as long as those fields can be easily viewed by the user.
+
+3) No Modified Version of the Font Software may use the Reserved Font
+Name(s) unless explicit written permission is granted by the corresponding
+Copyright Holder. This restriction only applies to the primary font name as
+presented to the users.
+
+4) The name(s) of the Copyright Holder(s) or the Author(s) of the Font
+Software shall not be used to promote, endorse or advertise any
+Modified Version, except to acknowledge the contribution(s) of the
+Copyright Holder(s) and the Author(s) or with their explicit written
+permission.
+
+5) The Font Software, modified or unmodified, in part or in whole,
+must be distributed entirely under this license, and must not be
+distributed under any other license. The requirement for fonts to
+remain under this license does not apply to any document created
+using the Font Software.
+
+TERMINATION
+This license becomes null and void if any of the above conditions are
+not met.
+
+DISCLAIMER
+THE FONT SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND,
+EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO ANY WARRANTIES OF
+MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT
+OF COPYRIGHT, PATENT, TRADEMARK, OR OTHER RIGHT. IN NO EVENT SHALL THE
+COPYRIGHT HOLDER BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY,
+INCLUDING ANY GENERAL, SPECIAL, INDIRECT, INCIDENTAL, OR CONSEQUENTIAL
+DAMAGES, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING
+FROM, OUT OF THE USE OR INABILITY TO USE THE FONT SOFTWARE OR FROM
+OTHER DEALINGS IN THE FONT SOFTWARE.
+
+BARLOW-CONDENSED
+Copyright 2017 The Barlow Project Authors (https://github.com/jpt/barlow) BarlowCondensed-ThinItalic.ttf: Copyright 2017 The Barlow Project Authors (https://github.com/jpt/barlow) BarlowCondensed-ExtraLight.ttf: Copyright 2017 The Barlow Project Authors (https://github.com/jpt/barlow) BarlowCondensed-ExtraLightItalic.ttf: Copyright 2017 The Barlow Project Authors (https://github.com/jpt/barlow) BarlowCondensed-Light.ttf: Copyright 2017 The Barlow Project Authors (https://github.com/jpt/barlow) BarlowCondensed-LightItalic.ttf: Copyright 2017 The Barlow Project Authors (https://github.com/jpt/barlow) BarlowCondensed-Regular.ttf: Copyright 2017 The Barlow Project Authors (https://github.com/jpt/barlow) BarlowCondensed-Italic.ttf: Copyright 2017 The Barlow Project Authors (https://github.com/jpt/barlow) BarlowCondensed-Medium.ttf: Copyright 2017 The Barlow Project Authors (https://github.com/jpt/barlow) BarlowCondensed-MediumItalic.ttf: Copyright 2017 The Barlow Project Authors (https://github.com/jpt/barlow) BarlowCondensed-SemiBold.ttf: Copyright 2017 The Barlow Project Authors (https://github.com/jpt/barlow) BarlowCondensed-SemiBoldItalic.ttf: Copyright 2017 The Barlow Project Authors (https://github.com/jpt/barlow) BarlowCondensed-Bold.ttf: Copyright 2017 The Barlow Project Authors (https://github.com/jpt/barlow) BarlowCondensed-BoldItalic.ttf: Copyright 2017 The Barlow Project Authors (https://github.com/jpt/barlow) BarlowCondensed-ExtraBold.ttf: Copyright 2017 The Barlow Project Authors (https://github.com/jpt/barlow) BarlowCondensed-ExtraBoldItalic.ttf: Copyright 2017 The Barlow Project Authors (https://github.com/jpt/barlow) BarlowCondensed-Black.ttf: Copyright 2017 The Barlow Project Authors (https://github.com/jpt/barlow) BarlowCondensed-BlackItalic.ttf: Copyright 2017 The Barlow Project Authors (https://github.com/jpt/barlow)
+
+This Font Software is licensed under the SIL Open Font License, Version 1.1.
+This license is copied below, and is also available with a FAQ at:
+http://scripts.sil.org/OFL
+
+
+-----------------------------------------------------------
+SIL OPEN FONT LICENSE Version 1.1 - 26 February 2007
+-----------------------------------------------------------
+
+PREAMBLE
+The goals of the Open Font License (OFL) are to stimulate worldwide
+development of collaborative font projects, to support the font creation
+efforts of academic and linguistic communities, and to provide a free and
+open framework in which fonts may be shared and improved in partnership
+with others.
+
+The OFL allows the licensed fonts to be used, studied, modified and
+redistributed freely as long as they are not sold by themselves. The
+fonts, including any derivative works, can be bundled, embedded,
+redistributed and/or sold with any software provided that any reserved
+names are not used by derivative works. The fonts and derivatives,
+however, cannot be released under any other type of license. The
+requirement for fonts to remain under this license does not apply
+to any document created using the fonts or their derivatives.
+
+DEFINITIONS
+"Font Software" refers to the set of files released by the Copyright
+Holder(s) under this license and clearly marked as such. This may
+include source files, build scripts and documentation.
+
+"Reserved Font Name" refers to any names specified as such after the
+copyright statement(s).
+
+"Original Version" refers to the collection of Font Software components as
+distributed by the Copyright Holder(s).
+
+"Modified Version" refers to any derivative made by adding to, deleting,
+or substituting -- in part or in whole -- any of the components of the
+Original Version, by changing formats or by porting the Font Software to a
+new environment.
+
+"Author" refers to any designer, engineer, programmer, technical
+writer or other person who contributed to the Font Software.
+
+PERMISSION & CONDITIONS
+Permission is hereby granted, free of charge, to any person obtaining
+a copy of the Font Software, to use, study, copy, merge, embed, modify,
+redistribute, and sell modified and unmodified copies of the Font
+Software, subject to the following conditions:
+
+1) Neither the Font Software nor any of its individual components,
+in Original or Modified Versions, may be sold by itself.
+
+2) Original or Modified Versions of the Font Software may be bundled,
+redistributed and/or sold with any software, provided that each copy
+contains the above copyright notice and this license. These can be
+included either as stand-alone text files, human-readable headers or
+in the appropriate machine-readable metadata fields within text or
+binary files as long as those fields can be easily viewed by the user.
+
+3) No Modified Version of the Font Software may use the Reserved Font
+Name(s) unless explicit written permission is granted by the corresponding
+Copyright Holder. This restriction only applies to the primary font name as
+presented to the users.
+
+4) The name(s) of the Copyright Holder(s) or the Author(s) of the Font
+Software shall not be used to promote, endorse or advertise any
+Modified Version, except to acknowledge the contribution(s) of the
+Copyright Holder(s) and the Author(s) or with their explicit written
+permission.
+
+5) The Font Software, modified or unmodified, in part or in whole,
+must be distributed entirely under this license, and must not be
+distributed under any other license. The requirement for fonts to
+remain under this license does not apply to any document created
+using the Font Software.
+
+TERMINATION
+This license becomes null and void if any of the above conditions are
+not met.
+
+DISCLAIMER
+THE FONT SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND,
+EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO ANY WARRANTIES OF
+MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT
+OF COPYRIGHT, PATENT, TRADEMARK, OR OTHER RIGHT. IN NO EVENT SHALL THE
+COPYRIGHT HOLDER BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY,
+INCLUDING ANY GENERAL, SPECIAL, INDIRECT, INCIDENTAL, OR CONSEQUENTIAL
+DAMAGES, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING
+FROM, OUT OF THE USE OR INABILITY TO USE THE FONT SOFTWARE OR FROM
+OTHER DEALINGS IN THE FONT SOFTWARE.
+
+GOTHIC-A1
+(C) Copyright HanYang I&C Co.,Ltd. All rights reserved. GothicA1-ExtraLight.ttf: (C) Copyright HanYang I&C Co.,Ltd. All rights reserved. GothicA1-Light.ttf: (C) Copyright HanYang I&C Co.,Ltd. All rights reserved. GothicA1-Regular.ttf: (C) Copyright HanYang I&C Co.,Ltd. All rights reserved. GothicA1-Medium.ttf: (C) Copyright HanYang I&C Co.,Ltd. All rights reserved. GothicA1-SemiBold.ttf: (C) Copyright HanYang I&C Co.,Ltd. All rights reserved. GothicA1-Bold.ttf: (C) Copyright HanYang I&C Co.,Ltd. All rights reserved. GothicA1-ExtraBold.ttf: (C) Copyright HanYang I&C Co.,Ltd. All rights reserved. GothicA1-Black.ttf: (C) Copyright HanYang I&C Co.,Ltd. All rights reserved.
+
+This Font Software is licensed under the SIL Open Font License, Version 1.1.
+This license is copied below, and is also available with a FAQ at:
+http://scripts.sil.org/OFL
+
+
+-----------------------------------------------------------
+SIL OPEN FONT LICENSE Version 1.1 - 26 February 2007
+-----------------------------------------------------------
+
+PREAMBLE
+The goals of the Open Font License (OFL) are to stimulate worldwide
+development of collaborative font projects, to support the font creation
+efforts of academic and linguistic communities, and to provide a free and
+open framework in which fonts may be shared and improved in partnership
+with others.
+
+The OFL allows the licensed fonts to be used, studied, modified and
+redistributed freely as long as they are not sold by themselves. The
+fonts, including any derivative works, can be bundled, embedded,
+redistributed and/or sold with any software provided that any reserved
+names are not used by derivative works. The fonts and derivatives,
+however, cannot be released under any other type of license. The
+requirement for fonts to remain under this license does not apply
+to any document created using the fonts or their derivatives.
+
+DEFINITIONS
+"Font Software" refers to the set of files released by the Copyright
+Holder(s) under this license and clearly marked as such. This may
+include source files, build scripts and documentation.
+
+"Reserved Font Name" refers to any names specified as such after the
+copyright statement(s).
+
+"Original Version" refers to the collection of Font Software components as
+distributed by the Copyright Holder(s).
+
+"Modified Version" refers to any derivative made by adding to, deleting,
+or substituting -- in part or in whole -- any of the components of the
+Original Version, by changing formats or by porting the Font Software to a
+new environment.
+
+"Author" refers to any designer, engineer, programmer, technical
+writer or other person who contributed to the Font Software.
+
+PERMISSION & CONDITIONS
+Permission is hereby granted, free of charge, to any person obtaining
+a copy of the Font Software, to use, study, copy, merge, embed, modify,
+redistribute, and sell modified and unmodified copies of the Font
+Software, subject to the following conditions:
+
+1) Neither the Font Software nor any of its individual components,
+in Original or Modified Versions, may be sold by itself.
+
+2) Original or Modified Versions of the Font Software may be bundled,
+redistributed and/or sold with any software, provided that each copy
+contains the above copyright notice and this license. These can be
+included either as stand-alone text files, human-readable headers or
+in the appropriate machine-readable metadata fields within text or
+binary files as long as those fields can be easily viewed by the user.
+
+3) No Modified Version of the Font Software may use the Reserved Font
+Name(s) unless explicit written permission is granted by the corresponding
+Copyright Holder. This restriction only applies to the primary font name as
+presented to the users.
+
+4) The name(s) of the Copyright Holder(s) or the Author(s) of the Font
+Software shall not be used to promote, endorse or advertise any
+Modified Version, except to acknowledge the contribution(s) of the
+Copyright Holder(s) and the Author(s) or with their explicit written
+permission.
+
+5) The Font Software, modified or unmodified, in part or in whole,
+must be distributed entirely under this license, and must not be
+distributed under any other license. The requirement for fonts to
+remain under this license does not apply to any document created
+using the Font Software.
+
+TERMINATION
+This license becomes null and void if any of the above conditions are
+not met.
+
+DISCLAIMER
+THE FONT SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND,
+EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO ANY WARRANTIES OF
+MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT
+OF COPYRIGHT, PATENT, TRADEMARK, OR OTHER RIGHT. IN NO EVENT SHALL THE
+COPYRIGHT HOLDER BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY,
+INCLUDING ANY GENERAL, SPECIAL, INDIRECT, INCIDENTAL, OR CONSEQUENTIAL
+DAMAGES, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING
+FROM, OUT OF THE USE OR INABILITY TO USE THE FONT SOFTWARE OR FROM
+OTHER DEALINGS IN THE FONT SOFTWARE.
+
+LIBRE-BASKERVILLE
+Copyright 2012 The Libre Baskerville Project Authors (https://github.com/impallari/Libre-Baskerville) LibreBaskerville-Italic[wght].ttf: Copyright 2012 The Libre Baskerville Project Authors (https://github.com/impallari/Libre-Baskerville)
+
+This Font Software is licensed under the SIL Open Font License, Version 1.1.
+This license is copied below, and is also available with a FAQ at:
+http://scripts.sil.org/OFL
+
+
+-----------------------------------------------------------
+SIL OPEN FONT LICENSE Version 1.1 - 26 February 2007
+-----------------------------------------------------------
+
+PREAMBLE
+The goals of the Open Font License (OFL) are to stimulate worldwide
+development of collaborative font projects, to support the font creation
+efforts of academic and linguistic communities, and to provide a free and
+open framework in which fonts may be shared and improved in partnership
+with others.
+
+The OFL allows the licensed fonts to be used, studied, modified and
+redistributed freely as long as they are not sold by themselves. The
+fonts, including any derivative works, can be bundled, embedded,
+redistributed and/or sold with any software provided that any reserved
+names are not used by derivative works. The fonts and derivatives,
+however, cannot be released under any other type of license. The
+requirement for fonts to remain under this license does not apply
+to any document created using the fonts or their derivatives.
+
+DEFINITIONS
+"Font Software" refers to the set of files released by the Copyright
+Holder(s) under this license and clearly marked as such. This may
+include source files, build scripts and documentation.
+
+"Reserved Font Name" refers to any names specified as such after the
+copyright statement(s).
+
+"Original Version" refers to the collection of Font Software components as
+distributed by the Copyright Holder(s).
+
+"Modified Version" refers to any derivative made by adding to, deleting,
+or substituting -- in part or in whole -- any of the components of the
+Original Version, by changing formats or by porting the Font Software to a
+new environment.
+
+"Author" refers to any designer, engineer, programmer, technical
+writer or other person who contributed to the Font Software.
+
+PERMISSION & CONDITIONS
+Permission is hereby granted, free of charge, to any person obtaining
+a copy of the Font Software, to use, study, copy, merge, embed, modify,
+redistribute, and sell modified and unmodified copies of the Font
+Software, subject to the following conditions:
+
+1) Neither the Font Software nor any of its individual components,
+in Original or Modified Versions, may be sold by itself.
+
+2) Original or Modified Versions of the Font Software may be bundled,
+redistributed and/or sold with any software, provided that each copy
+contains the above copyright notice and this license. These can be
+included either as stand-alone text files, human-readable headers or
+in the appropriate machine-readable metadata fields within text or
+binary files as long as those fields can be easily viewed by the user.
+
+3) No Modified Version of the Font Software may use the Reserved Font
+Name(s) unless explicit written permission is granted by the corresponding
+Copyright Holder. This restriction only applies to the primary font name as
+presented to the users.
+
+4) The name(s) of the Copyright Holder(s) or the Author(s) of the Font
+Software shall not be used to promote, endorse or advertise any
+Modified Version, except to acknowledge the contribution(s) of the
+Copyright Holder(s) and the Author(s) or with their explicit written
+permission.
+
+5) The Font Software, modified or unmodified, in part or in whole,
+must be distributed entirely under this license, and must not be
+distributed under any other license. The requirement for fonts to
+remain under this license does not apply to any document created
+using the Font Software.
+
+TERMINATION
+This license becomes null and void if any of the above conditions are
+not met.
+
+DISCLAIMER
+THE FONT SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND,
+EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO ANY WARRANTIES OF
+MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT
+OF COPYRIGHT, PATENT, TRADEMARK, OR OTHER RIGHT. IN NO EVENT SHALL THE
+COPYRIGHT HOLDER BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY,
+INCLUDING ANY GENERAL, SPECIAL, INDIRECT, INCIDENTAL, OR CONSEQUENTIAL
+DAMAGES, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING
+FROM, OUT OF THE USE OR INABILITY TO USE THE FONT SOFTWARE OR FROM
+OTHER DEALINGS IN THE FONT SOFTWARE.
+
+OVERPASS
+Copyright 2021 The Overpass Project Authors (https://github.com/RedHatOfficial/Overpass) Overpass-Italic[wght].ttf: Copyright 2021 The Overpass Project Authors (https://github.com/RedHatOfficial/Overpass)
+
+This Font Software is licensed under the SIL Open Font License, Version 1.1.
+This license is copied below, and is also available with a FAQ at:
+http://scripts.sil.org/OFL
+
+
+-----------------------------------------------------------
+SIL OPEN FONT LICENSE Version 1.1 - 26 February 2007
+-----------------------------------------------------------
+
+PREAMBLE
+The goals of the Open Font License (OFL) are to stimulate worldwide
+development of collaborative font projects, to support the font creation
+efforts of academic and linguistic communities, and to provide a free and
+open framework in which fonts may be shared and improved in partnership
+with others.
+
+The OFL allows the licensed fonts to be used, studied, modified and
+redistributed freely as long as they are not sold by themselves. The
+fonts, including any derivative works, can be bundled, embedded,
+redistributed and/or sold with any software provided that any reserved
+names are not used by derivative works. The fonts and derivatives,
+however, cannot be released under any other type of license. The
+requirement for fonts to remain under this license does not apply
+to any document created using the fonts or their derivatives.
+
+DEFINITIONS
+"Font Software" refers to the set of files released by the Copyright
+Holder(s) under this license and clearly marked as such. This may
+include source files, build scripts and documentation.
+
+"Reserved Font Name" refers to any names specified as such after the
+copyright statement(s).
+
+"Original Version" refers to the collection of Font Software components as
+distributed by the Copyright Holder(s).
+
+"Modified Version" refers to any derivative made by adding to, deleting,
+or substituting -- in part or in whole -- any of the components of the
+Original Version, by changing formats or by porting the Font Software to a
+new environment.
+
+"Author" refers to any designer, engineer, programmer, technical
+writer or other person who contributed to the Font Software.
+
+PERMISSION & CONDITIONS
+Permission is hereby granted, free of charge, to any person obtaining
+a copy of the Font Software, to use, study, copy, merge, embed, modify,
+redistribute, and sell modified and unmodified copies of the Font
+Software, subject to the following conditions:
+
+1) Neither the Font Software nor any of its individual components,
+in Original or Modified Versions, may be sold by itself.
+
+2) Original or Modified Versions of the Font Software may be bundled,
+redistributed and/or sold with any software, provided that each copy
+contains the above copyright notice and this license. These can be
+included either as stand-alone text files, human-readable headers or
+in the appropriate machine-readable metadata fields within text or
+binary files as long as those fields can be easily viewed by the user.
+
+3) No Modified Version of the Font Software may use the Reserved Font
+Name(s) unless explicit written permission is granted by the corresponding
+Copyright Holder. This restriction only applies to the primary font name as
+presented to the users.
+
+4) The name(s) of the Copyright Holder(s) or the Author(s) of the Font
+Software shall not be used to promote, endorse or advertise any
+Modified Version, except to acknowledge the contribution(s) of the
+Copyright Holder(s) and the Author(s) or with their explicit written
+permission.
+
+5) The Font Software, modified or unmodified, in part or in whole,
+must be distributed entirely under this license, and must not be
+distributed under any other license. The requirement for fonts to
+remain under this license does not apply to any document created
+using the Font Software.
+
+TERMINATION
+This license becomes null and void if any of the above conditions are
+not met.
+
+DISCLAIMER
+THE FONT SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND,
+EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO ANY WARRANTIES OF
+MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT
+OF COPYRIGHT, PATENT, TRADEMARK, OR OTHER RIGHT. IN NO EVENT SHALL THE
+COPYRIGHT HOLDER BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY,
+INCLUDING ANY GENERAL, SPECIAL, INDIRECT, INCIDENTAL, OR CONSEQUENTIAL
+DAMAGES, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING
+FROM, OUT OF THE USE OR INABILITY TO USE THE FONT SOFTWARE OR FROM
+OTHER DEALINGS IN THE FONT SOFTWARE.
+
+TINOS
+Copyright 2026 The Tinos Project Authors (https://github.com/googlefonts/tinos) Tinos-Italic.ttf: Copyright 2026 The Tinos Project Authors (https://github.com/googlefonts/tinos) Tinos-Bold.ttf: Copyright 2026 The Tinos Project Authors (https://github.com/googlefonts/tinos) Tinos-BoldItalic.ttf: Copyright 2026 The Tinos Project Authors (https://github.com/googlefonts/tinos)
+
+This Font Software is licensed under the SIL Open Font License, Version 1.1.
+This license is copied below, and is also available with a FAQ at:
+http://scripts.sil.org/OFL
+
+
+-----------------------------------------------------------
+SIL OPEN FONT LICENSE Version 1.1 - 26 February 2007
+-----------------------------------------------------------
+
+PREAMBLE
+The goals of the Open Font License (OFL) are to stimulate worldwide
+development of collaborative font projects, to support the font creation
+efforts of academic and linguistic communities, and to provide a free and
+open framework in which fonts may be shared and improved in partnership
+with others.
+
+The OFL allows the licensed fonts to be used, studied, modified and
+redistributed freely as long as they are not sold by themselves. The
+fonts, including any derivative works, can be bundled, embedded,
+redistributed and/or sold with any software provided that any reserved
+names are not used by derivative works. The fonts and derivatives,
+however, cannot be released under any other type of license. The
+requirement for fonts to remain under this license does not apply
+to any document created using the fonts or their derivatives.
+
+DEFINITIONS
+"Font Software" refers to the set of files released by the Copyright
+Holder(s) under this license and clearly marked as such. This may
+include source files, build scripts and documentation.
+
+"Reserved Font Name" refers to any names specified as such after the
+copyright statement(s).
+
+"Original Version" refers to the collection of Font Software components as
+distributed by the Copyright Holder(s).
+
+"Modified Version" refers to any derivative made by adding to, deleting,
+or substituting -- in part or in whole -- any of the components of the
+Original Version, by changing formats or by porting the Font Software to a
+new environment.
+
+"Author" refers to any designer, engineer, programmer, technical
+writer or other person who contributed to the Font Software.
+
+PERMISSION & CONDITIONS
+Permission is hereby granted, free of charge, to any person obtaining
+a copy of the Font Software, to use, study, copy, merge, embed, modify,
+redistribute, and sell modified and unmodified copies of the Font
+Software, subject to the following conditions:
+
+1) Neither the Font Software nor any of its individual components,
+in Original or Modified Versions, may be sold by itself.
+
+2) Original or Modified Versions of the Font Software may be bundled,
+redistributed and/or sold with any software, provided that each copy
+contains the above copyright notice and this license. These can be
+included either as stand-alone text files, human-readable headers or
+in the appropriate machine-readable metadata fields within text or
+binary files as long as those fields can be easily viewed by the user.
+
+3) No Modified Version of the Font Software may use the Reserved Font
+Name(s) unless explicit written permission is granted by the corresponding
+Copyright Holder. This restriction only applies to the primary font name as
+presented to the users.
+
+4) The name(s) of the Copyright Holder(s) or the Author(s) of the Font
+Software shall not be used to promote, endorse or advertise any
+Modified Version, except to acknowledge the contribution(s) of the
+Copyright Holder(s) and the Author(s) or with their explicit written
+permission.
+
+5) The Font Software, modified or unmodified, in part or in whole,
+must be distributed entirely under this license, and must not be
+distributed under any other license. The requirement for fonts to
+remain under this license does not apply to any document created
+using the Font Software.
+
+TERMINATION
+This license becomes null and void if any of the above conditions are
+not met.
+
+DISCLAIMER
+THE FONT SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND,
+EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO ANY WARRANTIES OF
+MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT
+OF COPYRIGHT, PATENT, TRADEMARK, OR OTHER RIGHT. IN NO EVENT SHALL THE
+COPYRIGHT HOLDER BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY,
+INCLUDING ANY GENERAL, SPECIAL, INDIRECT, INCIDENTAL, OR CONSEQUENTIAL
+DAMAGES, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING
+FROM, OUT OF THE USE OR INABILITY TO USE THE FONT SOFTWARE OR FROM
+OTHER DEALINGS IN THE FONT SOFTWARE.
+
+CITY GUIDES
+Street maps © OpenStreetMap contributors, https://www.openstreetmap.org/copyright (ODbL).
+The site includes the city-specific credits from the Sources sections of cities/*/NOTES.md below.
+
+DETROIT
+- Checked parking rows against USGS aerials (PD, https://basemap.nationalmap.gov/arcgis/rest/services/USGSImageryOnly/MapServer).
+- Parked SUV stance compared with w_lemay, https://commons.wikimedia.org/wiki/File:Carlton_Lofts,_John_R_Street,_Park,_Midtown,_Detroit,_MI.jpg (CC BY-SA 2.0).
+- Checked labels against OSM (ODbL) 58897794, 382924779 and photos by TracieMichelle https://commons.wikimedia.org/?curid=72842642, Michael Barera https://commons.wikimedia.org/?curid=46008451, Coreyfein01 https://commons.wikimedia.org/?curid=149223220 (CC BY-SA 4.0) and P199 https://commons.wikimedia.org/?curid=20284594 (CC BY-SA 3.0), estimating Midtown’s reach from the Woodward photo below.
+- Estimated mirror shape and reflections compared with [Storm clouds in mirror view](https://commons.wikimedia.org/wiki/File:Storm_clouds_in_mirror_view_%2852353810984%29.jpg) by Joshua Tree National Park (public domain).
+- Tree cover comparison at Boston Boulevard, w_lemay https://commons.wikimedia.org/?curid=159511856 (CC BY-SA 2.0).
+- Arena bays, roofs & heights est. OSM (ODbL) 526548805 656158232–316 656344532–5 110555611 110555613–4 559288135, USGS (PD), https://commons.wikimedia.org/?curid=186448217 US Gov (PD), 76146679 182017846 185400468 Michael Barera & 118451717 JJonahJackalope (CC BY-SA 4.0), 2578806 2589171 Mikerussell (CC BY-SA 3.0), 69882786 Ed, 160007806 Tony Webster & 110127194 Barbara Eckstein (CC BY 2.0).
+
+- District edges, bays, porches and roofs estimated from the street and building data below and Commons photos 4556018, 5993734 and 7802817, with 202569254 for skyline contrast (credits and licences below).
+- I-75 paint estimated from Jason Zhang https://commons.wikimedia.org/?curid=75792295 (CC BY-SA 3.0), 42-BRT https://commons.wikimedia.org/?curid=196288744 (CC BY-SA 4.0).
+- Fronts, heights & seats est. OSM (ODbL) 1037288893 105554838 105554841 353504256 353504258–9 201798934–5, w_lemay 133830658 & Barera 46008451 114596132 below, Bagley Judith Jackson https://commons.wikimedia.org/?curid=145576121 & Pappy’s PDru2014 https://commons.wikimedia.org/?curid=74537443 (CC BY 2.0).
+- Estimated bridge clearance and turning space from © OpenStreetMap contributors https://osm.org/copyright (ODbL) 110558327, 110558331, 110558975, 597615555, 69000319, both maps under detroit-skywalks and USGS https://basemap.nationalmap.gov (PD), and checked the views against the park and Shed 3 photos credited below.
+- Turn lanes OSM (ODbL, below) 233398969 401155497 416081070, widths estimated from USGS (below) and USDA NAIP https://planetarycomputer.microsoft.com/dataset/naip (both public domain).
+- Woodward junctions and park checked against OSM (ODbL, below) 8745237, 107339858, 526548802, 8746760, 107622369 and Michael Barera’s https://commons.wikimedia.org/wiki/File:Detroit_December_2021_61_(Columbia_Street).jpg (CC BY-SA 4.0).
+- Views, areas, doors, rims & lights estimated from USGS 2017, OSM (ODbL) n18994998 7903531256 r14903749 w107479960 419447165 557852369–71 419447171–4 107366471 69000290 747431037–9 400904485 747431044 747431046 747431053 & https://commons.wikimedia.org/?curid=134289002 w_lemay (CC BY-SA 2.0), 45728791 Jeff Dunn (CC BY 2.0), 183566430 City of Detroit (PD), 76181044 KOCHESSE80 (CC BY-SA 4.0).
+- Riverfront est. OSM n1215294644 w69706033 1307210646 419447156 107460363–4 107460367 107606558 30258238 419447165 69349404, https://commons.wikimedia.org/?curid=28188000 Al R & 159511096 w_lemay (CC BY-SA 2.0), 2180509 Mikerussell (CC BY-SA 3.0), 171076457 Chris Woodrich (CC BY-SA 4.0), 190858817–8 RuralResurrection (CC BY 4.0), 120895919 Notorious4life & 17552613 The Devil's Advocate (CC0).
+- Belle Isle © OpenStreetMap contributors https://osm.org/copyright (ODbL) r9185988 w107227702 w107227742 w32613907 n6184658996, bays, dock, garden & heights est. from https://commons.wikimedia.org/?curid=62238841 Drklinkert & 111382519 SigmaIota (CC BY-SA 4.0), 12986267 Rmhermen (CC BY-SA 3.0) & 202569254 TheWxResearcher (CC BY 4.0).
+- **detroit-houses** — Estimated porch placement, lot edges and car mix from Commons photos (https://commons.wikimedia.org/?curid= plus ID, CC BY-SA) by Stanthejeep (4556018, 2.5), Andrew Jameson (5993734, 4923075, 8786950, 7802817, 3.0), Jtmichcock (10088465, 3.0) and Michael Barera (46008451, 4.0), using the street and building data credited below.
+- Lanes, paving and shops © OpenStreetMap contributors (ODbL) 40879403 443535736 422037774 454736569 526558438 692413792 1172207996, widths, posts, heights & colours estimated from USGS (PD) and https://commons.wikimedia.org/?curid=159511825 & 133830658 w_lemay (CC BY-SA 2.0), 22547845 & 4662176 Andrew Jameson (CC BY-SA 3.0), 128662814 42-BRT (CC BY-SA 4.0), 112940188 Notorious4life (CC0).
+- **detroit-breaks** — Checked crossings and rentals on w233004494 w220270511 w8740414 w105520942 n5005747027 n850894688 (© OpenStreetMap contributors https://osm.org/copyright ODbL 1.0), streets and the ballpark on USDA/USGS aerials https://basemap.nationalmap.gov (public domain), and estimated the concourse, doors, deck and tunnel heights.
+
+- Estimates from OSM (ODbL) w112057847,769476105,780568670–2,58826126,69025246 r1553447,8874010 and https://commons.wikimedia.org/?curid=99640044 & 99636344 Fisher Andre Carrotflower, 70669711,37648870 DIA & 114596062–3 Old Main Michael Barera (CC BY-SA 4.0), 174893747 Fisher TheWxResearcher (CC0), Library 10490427 Andrew Jameson, 10969961 Beyond My Ken, 17009246 Mikerussell (CC BY-SA 3.0).
+- Bridge clearance comparison only, Notorious4life https://commons.wikimedia.org/wiki/File:Interstate75overDelray.jpg (public domain).
+- **detroit-market-day**. Estimated Saturday bustle, goods and lighting from Michael Barera https://commons.wikimedia.org/?curid=132926663, Shed 2 arches from Andrew Jameson https://commons.wikimedia.org/?curid=8786939 & 8786959 (CC BY-SA 3.0), Etx313 https://commons.wikimedia.org/?curid=34741674 (CC BY 4.0), plan w59440453 © OpenStreetMap contributors https://osm.org/copyright (ODbL).
+
+- **detroit-scott** — Plan, tags and approach © OpenStreetMap contributors https://osm.org/copyright (ODbL 1.0) w107194067 w107194267 r9146545 w106948981, with stone, heights and spray estimated by eye from Mkrajenke12 https://commons.wikimedia.org/?curid=50230562 and Drklinkert https://commons.wikimedia.org/?curid=62238688 (both CC BY-SA 4.0).
+- **detroit-market** — Plan © OpenStreetMap contributors https://osm.org/copyright (ODbL 1.0) w59440457 w59440453 w59440438 w581362403, roof USGS https://basemap.nationalmap.gov (PD), heights est. from Andrew Jameson https://commons.wikimedia.org/?curid=8786950 & https://commons.wikimedia.org/?curid=8786959, stalls Michael Barera https://commons.wikimedia.org/?curid=132926663 (CC BY-SA 3.0).
+- **detroit-forecourts** — Estimated parking conflicts from the walk, steps, drive and museum outline (w105615145, w557852373, w68961607, r1553447, © OpenStreetMap contributors, https://www.openstreetmap.org/copyright, ODbL 1.0) and checked the open entrance against Michael Barera’s photo (https://commons.wikimedia.org/wiki/File:Detroit_Institute_of_Arts_July_2018_1.jpg, CC BY-SA 4.0).
+- Roof, ridge and eave estimates from USGS [Wayne County 2017](https://s3-us-west-2.amazonaws.com/usgs-lidar-public/USGS_LPC_MI_WayneCo_2017_LAS_2018/ept.json) (public domain) and [Overture Maps Foundation](https://docs.overturemaps.org/attribution/) (ODbL 1.0), photos by [Andrew Heneen](https://commons.wikimedia.org/?curid=148504612) (CC BY 4.0), [42-BRT](https://commons.wikimedia.org/?curid=122425269) (CC BY-SA 4.0), [Bnosnhoj](https://commons.wikimedia.org/?curid=11466031), [Mikerussell](https://commons.wikimedia.org/?curid=17008945) and [DeeMusil](https://commons.wikimedia.org/?curid=6692519) (CC BY-SA 3.0).
+- Jetpack City contributors, https://github.com/dannomayernotabot/jetpack-city (MIT). The original Detroit models and viewpoints were moved here together.
+- Street map for the ride and the viewpoint checks © OpenStreetMap contributors, https://www.openstreetmap.org/copyright (ODbL).
+- Aerial view of downtown by Robert Thompson (Ab5602), https://commons.wikimedia.org/wiki/File:Aerial_View_of_Downtown_Detroit_and_Rennaissance_Center.jpg (CC BY-SA 4.0). Skyline comparison only.
+- Detroit freeway lanes, ramp destinations and building finishes and storeys © OpenStreetMap contributors, https://www.openstreetmap.org/copyright, retrieved through https://overpass-api.de/api/interpreter on 25 December 2026. The simplified roads in detroit/lanes.bin and wall records in detroit/s-book-*.json remain under ODbL 1.0, https://opendatacommons.org/licenses/odbl/1-0/.
+- Meta and World Resources Institute (WRI), Version 2 High Resolution Canopy Height Maps (CHMv2), 2026, https://registry.opendata.aws/dataforgood-fb-forestsv2/, accessed 25 December 2026. Source imagery for CHM © 2016 Vantor. CC BY 4.0, https://creativecommons.org/licenses/by/4.0/. The game estimates crown positions, heights and radii from the height grid and packs them into detroit/s-trees-*.bin.
+- Street comparisons only, via Wikimedia Commons. West Canfield by Andrew Jameson, https://commons.wikimedia.org/wiki/File:West_Canfield_Historic_District_1_-_Detroit_Michigan.jpg (CC BY-SA 3.0). Woodward by w_lemay, https://commons.wikimedia.org/wiki/File:Woodward_Avenue,_Cultural_Center,_Midtown,_Detroit,_MI.jpg (CC BY-SA 2.0).
+- Pavement, bank and ramp comparisons only. Chrysler Freeway by Sean Marshall, https://commons.wikimedia.org/wiki/File:I-75_Chrysler_Freeway_looking_south.jpg (CC BY-SA 2.0). West Canfield by Andrew Jameson, https://commons.wikimedia.org/wiki/File:West_Canfield_Historic_District_2_-_Detroit_Michigan.jpg (CC BY-SA 3.0).
+- **detroit-places**. Jetpack City contributors, https://github.com/dannomayernotabot/jetpack-city (MIT), for the original models and Steamboat Springs loader. Position and outline checks © OpenStreetMap contributors, https://www.openstreetmap.org/copyright (ODbL 1.0). Visual comparisons only. Fox Theatre by Michael Barera, https://commons.wikimedia.org/wiki/File:Detroit_December_2019_14_(Fox_Theatre).jpg (CC BY-SA 4.0). Motown Museum by londonexpat, https://commons.wikimedia.org/wiki/File:Motown_Museum_Detroit_(52755960301).jpg (CC BY-SA 2.0). Michigan Central Station by Cards84664, https://commons.wikimedia.org/wiki/File:Michigan_Central_Station,_May_2024_(3).png (CC BY-SA 4.0).
+- **detroit-skywalks** — © OpenStreetMap contributors (ODbL 1.0), [west span](https://www.openstreetmap.org/way/1016015589), [east span](https://www.openstreetmap.org/way/1016015588), [Monroe Street](https://www.openstreetmap.org/way/742989450) and [adjoining building](https://www.openstreetmap.org/way/677584523) for tags and outlines. Checked the game's [OpenFreeMap](https://openfreemap.org/) street tiles and [Overture Maps Foundation](https://docs.overturemaps.org/attribution/) building tiles (ODbL 1.0) for street crossings, building parts and heights, including [USGS lidar](https://www.usgs.gov/3d-elevation-program) (public domain) for roof heights. [Michael Barera, Monroe Street in Greektown](<https://commons.wikimedia.org/wiki/File:Detroit_December_2015_01_(Greektown).jpg>) (CC BY-SA 4.0), viewed for glazing, bracing and trim.
+- **detroit-campus**. Park boundaries, footprints, positions and heights © OpenStreetMap contributors, https://www.openstreetmap.org/copyright (ODbL 1.0), ways 107622369, 455187194, 107622362, 1307535737, 107624906, 107622364, 1201141667 and 1201141668. Visual comparisons only. Mikerussell at en.wikipedia, https://commons.wikimedia.org/wiki/File:DetroitCampusMartiusPark.jpg for the open centre and skyline and https://commons.wikimedia.org/wiki/File:Woodward_Fountaindetroit.jpg for the water, stone and café seating (both CC BY-SA 3.0). A Healthier Michigan, https://commons.wikimedia.org/wiki/File:Woodward_Avenue_at_Campus_Martius,_May_2017.jpg (CC BY-SA 2.0) for the Woodward approach and rails. RuralResurrection, https://commons.wikimedia.org/wiki/File:The_lawn_at_Campus_Martius_Park.jpg (CC BY 4.0) for the canopy, light standards and lawn.
+- **detroit-station**. Jetpack City contributors, https://github.com/dannomayernotabot/jetpack-city (MIT), for the original station and landmark kit. Station outline, building parts, height and Roosevelt Park paths © OpenStreetMap contributors (ODbL 1.0), https://www.openstreetmap.org/copyright, https://www.openstreetmap.org/way/805151309, https://www.openstreetmap.org/way/105771103, https://www.openstreetmap.org/way/655089833, https://www.openstreetmap.org/way/30259672, https://www.openstreetmap.org/way/105771106, https://www.openstreetmap.org/way/655089822, https://www.openstreetmap.org/way/655089834, https://www.openstreetmap.org/way/1322329234 and https://www.openstreetmap.org/way/1158976268. Cards84664, https://commons.wikimedia.org/wiki/File:Michigan_Central_Station,_May_2024_(3).png (CC BY-SA 4.0), viewed for proportions, stonework, glazing and planting.
+- **detroit-station**. Jetpack City model (MIT), OSM geometry (ODbL) and Cards84664 proportions (CC BY-SA 4.0) linked in detroit-places (ways 805151309, 105771103, 655089833, 30259672, 105771106, 655089822, 655089834, 1322329234, 1158976268), with estimated relief and lighting from PunkToad, https://commons.wikimedia.org/wiki/File:Restored_Michigan_Central_Station.jpg (CC BY 2.0).
+- **detroit-motown**. Map © OpenStreetMap contributors w105533840 w327070357 (ODbL 1.0), roofs USGS basemap.nationalmap.gov (PD), fronts commons.wikimedia.org/?curid=129742338 londonexpat CC BY-SA 2.0, 185401202 Michael Barera, 73023149 Moundcreek, 198343534 Peter Kersten (CC BY-SA 4.0), 2907568 Blob4000, 3837371 TMPeukert (PD), 38635073 Dig Downtown Detroit CC BY 2.0, bay and heights estimated.
+- **detroit-woodward**. Lots, floors, names © OpenStreetMap contributors https://osm.org/copyright w107483263 w232392221 w232392220 n5952706889 n565695123 n10840580924, 15 m via OpenFreeMap https://openfreemap.org, Overture Maps Foundation https://docs.overturemaps.org/attribution/ (ODbL 1.0), finishes estimated from JJonahJackalope https://commons.wikimedia.org/?curid=118449657 (CC BY-SA 4.0).
+- Estimated ballpark entry proportions and paving from Cacophony (CC BY-SA 3.0) https://commons.wikimedia.org/?curid=2523054 and Flibirigit (public domain) https://commons.wikimedia.org/?curid=2591158 and checked the field against Michael Barera’s third-base view below (5527761).
+- **detroit-comerica**. Plan © OpenStreetMap contributors https://osm.org/copyright (ODbL) 107328436,186518782,559288136–7,1307250150–6,110555613 & USGS https://basemap.nationalmap.gov PD, tiers & lights est. from Michael Barera CC BY-SA 4.0 https://commons.wikimedia.org/?curid=5527761 https://commons.wikimedia.org/?curid=5527720 & Jake Novak CC BY 2.5 https://commons.wikimedia.org/?curid=840255.
+- **detroit-fox**. Form by Jetpack City contributors (MIT https://github.com/dannomayernotabot/jetpack-city), outline w69134132, pin n6150469184 © OpenStreetMap contributors (ODbL https://www.openstreetmap.org/copyright), facade and lights estimated from Michael Barera https://commons.wikimedia.org/?curid=85140994 and Stephanie Hume https://commons.wikimedia.org/?curid=47392554 (CC BY-SA 4.0).
+- Wall dates © OpenStreetMap contributors (ODbL, above) and https://wikidata.org contributors (CC0), district via https://npgallery.nps.gov (NPS 09001067, PD), https://data.detroitmi.gov parcels skipped (unclear licence), heights and finishes estimated from storeys and Commons links in book.json (PD, CC0, CC BY, CC BY-SA, viewing only), including Chris Woodrich (171095567, CC BY-SA 4.0).
+- Bridge heights, grades, widths, bank slopes and retaining wall heights estimated from © OpenStreetMap contributors osm.org/copyright (ODbL) via OpenFreeMap 8740459 443535726 443535731 443535729 30259903 455536785 455536799 89413703 747431052 377273644 1434815562 168177942, USGS 3DEP mapterhorn.com/attribution & USDA/USGS basemap.nationalmap.gov (PD), banks checked vs Jason Zhang commons.wikimedia.org/?curid=75792295 (CC BY-SA 3.0), Ab5602 commons.wikimedia.org/?curid=116986766 (CC BY-SA 4.0) & formulanone commons.wikimedia.org/?curid=149818317 (CC BY-SA 2.0).
+- Views, heights & details estimated from © OpenStreetMap contributors (ODbL) 4898838 330839648 742989450 735053634 107458391 & book.json, Antony-22 commons.wikimedia.org/?curid=168326540, Michael Barera commons.wikimedia.org/?curid=114596132 & Monroe above, JJonahJackalope commons.wikimedia.org/?curid=118450682 (CC BY-SA 4.0), Andrew Jameson commons.wikimedia.org/?curid=8955230 (CC BY-SA 3.0).
+
+- © OpenStreetMap contributors (ODbL, link above) 107622364, 107622380, 107339858, 8745237, 500362790 for Parc’s one storey, the lawn and street names, with roof height, finishes and edging estimated from the lawn photo above.
+
+JOS
+Photos were only looked at. None of them is in the game. All sizes read off them are estimates.
+
+- **Streets, outlines, places** © OpenStreetMap contributors, https://www.openstreetmap.org/copyright (ODbL 1.0), through https://overpass-api.de on 26 December 2026. Old Main Market way 210768639. Terminus roundabouts ways 205402295 and 205402288, the sculpture on the west one node 2208277232. Ahmadu Bello Way 205402307, Bauchi Road 205402305. Roundabout near Old Bukuru Park way 205991385. Ali Kazaure Mosque relation 11637822, outer wall way 848569779. Museum gallery way 273801658, its wing way 273801654, museum road way 176995266. Farin Gada Market node 14312272401, Farin Gada Road way 170114822. University library way 848569905, node 7917880803. Old Airport Junction node 3441442327, its roundabout way 688809144. Aircraft node 6601065846 inside roundabout way 218801361. Rayfield Resort node 6121148766, its lake way 172391612. Lamingo Dam way 172391599.
+- **Terminus stalls, goods, cab colours, shops of two and three floors**: “Terminus, Jos” by Jiří Komárek, https://commons.wikimedia.org/wiki/File:Terminus,_Jos.jpg (CC BY-SA 4.0); “Terminus, Jos (03)”, https://commons.wikimedia.org/wiki/File:Terminus,_Jos_(03).jpg, and “Terminus, Jos (06)”, https://commons.wikimedia.org/wiki/File:Terminus,_Jos_(06).jpg, by the same (CC BY-SA 4.0); “Terminus market traffic” by Simoniwodi, https://commons.wikimedia.org/wiki/File:Terminus_market_traffic.jpg (CC BY-SA 4.0); “Kasuwar Jos” by Mahuta, https://commons.wikimedia.org/wiki/File:Kasuwar_Jos.jpg (CC BY-SA 4.0); “Street trade” by Ifexmeco, https://commons.wikimedia.org/wiki/File:Street_trade.jpg (CC BY-SA 4.0), for the barrow.
+- **Terminus tower, its medallion and painted kerb**: “Terminus Roundabout Plateau State” by Simoniwodi, https://commons.wikimedia.org/wiki/File:Terminus_Roundabout_Plateau_State.jpg (CC BY-SA 4.0); “AHMADU BELLO WAY ROUND ABOUT JOS NIGERIA - panoramio” by el-siddeeq lame, https://commons.wikimedia.org/wiki/File:AHMADU_BELLO_WAY_ROUND_ABOUT_JOS_NIGERIA_-_panoramio.jpg (CC BY 3.0).
+- **Ruined market, zinc hoarding, umbrellas before it, hoarding frame on the roof**: “Terminus Market west” by Simoniwodi, https://commons.wikimedia.org/wiki/File:Terminus_Market_west.jpg (CC BY-SA 4.0), taken 11 November 2020. **Its eight-sided tower and the overgrown roof**: “Jos Main Market 1” by Umabruka, https://commons.wikimedia.org/wiki/File:Jos_Main_Market_1.jpg (CC BY-SA 4.0).
+- **Zinc roofs**: “Plateau Riders Motor Park, Terminus, Jos, Plateau state, Nigeria” by Eesarh, https://commons.wikimedia.org/wiki/File:Plateau_Riders_Motor_Park,_Terminus,_Jos,_Plateau_state,_Nigeria.jpg (CC BY-SA 4.0).
+- **Old Bukuru Park sculpture**: “Old Buruku Park Jos” and “Old Buruku Park Jos 1” by Anurikaonu, https://commons.wikimedia.org/wiki/File:Old_Buruku_Park_Jos.jpg and https://commons.wikimedia.org/wiki/File:Old_Buruku_Park_Jos_1.jpg (CC BY-SA 4.0).
+- **Mosque**: “CENTRAL MOSQUE JOS NIGERIA - panoramio” by el-siddeeq lame, https://commons.wikimedia.org/wiki/File:CENTRAL_MOSQUE_JOS_NIGERIA_-_panoramio.jpg (CC BY 3.0). Its place tag, 9.929244, 8.888068, lies on the road south of the wall, so the photo shows the south front.
+- **Museum gallery and wing**: “Nat Museum, Jos” by DipoTayo, https://commons.wikimedia.org/wiki/File:Nat_Museum,_Jos.jpg (CC BY-SA 4.0). Also looked at: “Museum, Jos” and “Museum, Jos (02)” to “(05)” by Jiří Komárek, https://commons.wikimedia.org/wiki/File:Museum,_Jos.jpg (CC BY-SA 4.0).
+- **University library**: “Library University of Jos” by Abdulmuddalib Iabrahim Salisu, https://commons.wikimedia.org/wiki/File:Library_University_of_Jos.jpg (CC0).
+- **Old Airport Roundabout crown**: “Old airport roundabout, Jos” by Friday musa, https://commons.wikimedia.org/wiki/File:Old_airport_roundabout,_Jos.jpg (CC BY-SA 4.0); “Old Airport Road Roundabout Jos 1” and “2” by Anurikaonu, https://commons.wikimedia.org/wiki/File:Old_Airport_Road_Roundabout_Jos_1.jpg and https://commons.wikimedia.org/wiki/File:Old_Airport_Road_Roundabout_Jos_2.jpg (CC BY-SA 4.0).
+- **Air Force jet, plinth, hedge and fence**: “Airforce Roundabouts Yingi Rayfield, Jos” by Friday musa, https://commons.wikimedia.org/wiki/File:Airforce_Roundabouts_Yingi_Rayfield,_Jos.jpg (CC BY-SA 4.0). Type read from its shape as an Aero L-29, whose length and span are general knowledge.
+- **Rayfield shelters and jetty**: “Rayfield resort, Jos” by Arcgwandu, https://commons.wikimedia.org/wiki/File:Rayfield_resort,_Jos.jpg (CC BY-SA 4.0), taken 2016. **The lake**: “Rayfield Resort” by Spatialxplora, https://commons.wikimedia.org/wiki/File:Rayfield_Resort.jpg (CC BY 4.0).
+- **Boulders, dry grass, euphorbia**: “Gog and magog shere hills jos” by Martemmedia, https://commons.wikimedia.org/wiki/File:Gog_and_magog_shere_hills_jos.jpg (CC BY-SA 4.0); “Shere hills landscape” by Shinaphemmy, https://commons.wikimedia.org/wiki/File:Shere_hills_landscape.jpg (CC BY-SA 4.0); “Lamingo shere hills” by Kurpwa magdiel, https://commons.wikimedia.org/wiki/File:Lamingo_shere_hills.jpg (CC BY-SA 4.0).
+- **Looked at, not used for a model**: “Jos Polo Ground” by Spatialxplora, https://commons.wikimedia.org/wiki/File:Jos_Polo_Ground.jpg (CC BY 4.0); “Lamigo Dam Front View, Jos” by Kid Keen 47, https://commons.wikimedia.org/wiki/File:Lamigo_Dam_Front_View,_Jos.jpg (CC BY-SA 4.0).
+- **People**: Microsoft Rocketbox avatars, https://github.com/microsoft/Microsoft-Rocketbox (MIT). Skin of ten of the twelve was made darker by tools/people.mjs, because the library has few Black people.
+
+SEATTLE
+- Checked parking against USGS aerials (PD, https://basemap.nationalmap.gov/arcgis/rest/services/USGSImageryOnly/MapServer).
+- Parking on grades compared with Atomic Taco, https://commons.wikimedia.org/wiki/File:Queen_Anne_from_Lower_Queen_Anne_(4463346140).jpg (CC BY-SA 2.0).
+- Estimated lane wear compared with Aurora Avenue by Joe Mabel, https://commons.wikimedia.org/?curid=4393836 (CC BY-SA 3.0).
+- Station entrances (359629973, 160553204) estimated from photos by Joe Mabel (CC BY-SA 3.0) https://commons.wikimedia.org/?curid=2738065 and https://commons.wikimedia.org/?curid=21770802.
+- Tree cover comparison at MoPOP, philstyle https://commons.wikimedia.org/?curid=49069720 (CC BY 2.0).
+- Bridge paint estimated from Steven Pavlov https://commons.wikimedia.org/?curid=157234349, Joe Mabel https://commons.wikimedia.org/?curid=125779287 (CC BY-SA 4.0).
+- Freeway reference, SounderBruce https://commons.wikimedia.org/wiki/File:I-5_northbound_from_Yesler_Way,_Seattle.jpg (CC BY 3.0).
+- Footway reference, Cumulus Clouds https://commons.wikimedia.org/wiki/File:SB_traffic_on_GW_Memorial_Bridge.jpg (CC BY-SA 3.0).
+- Jetpack City contributors, https://github.com/dannomayernotabot/jetpack-city/tree/main/tools/seattle/book (MIT). The local shopfront survey gives the source of each observation.
+- Freeway lanes and exits © OpenStreetMap contributors, https://www.openstreetmap.org/copyright (ODbL 1.0). Retrieved through https://overpass-api.de/api/interpreter and simplified for the game.
+- Corner Market on First Avenue by Joe Mabel, https://commons.wikimedia.org/wiki/File:Pike_Place_Market_-_First_Ave_side_of_Corner_Market_01.jpg (CC BY-SA 3.0). Comparison of the arches, clock and shopfronts only.
+- Downtown from the Space Needle by Greekafella, https://commons.wikimedia.org/wiki/File:View_of_Downtown_Seattle_from_Space_Needle.JPG (public domain). Skyline comparison only.
+- Roof, ridge and eave estimates from USGS WA_KingCo_1_2021 and aerials (PD, usgs.gov), OSM and Overture (ODbL, docs.overturemaps.org/attribution), compared with en.wikipedia.org (Seattle tallest buildings, Space Needle, CC BY-SA 4) and commons.wikimedia.org/?curid=2488447,43622703/79496286 Joe Mabel (BY-SA 3/4), 36695980 ragesoss (BY-SA 2), 18304173 Seattle Municipal Archives (BY 2), 42379573 Gephart (PD).
+
+STEAMBOAT-SPRINGS
+- Checked mall parking rows against USGS aerials (PD, https://basemap.nationalmap.gov/arcgis/rest/services/USGSImageryOnly/MapServer).
+- Checked paths and estimated terrace and boarding clearances against © OpenStreetMap contributors (ODbL, https://www.openstreetmap.org/copyright, 1106456431, 237694584, 241882954, 5012803626) and USDA/USGS aerials (public domain, https://basemap.nationalmap.gov/arcgis/rest/services/USGSImageryOnly/MapServer).
+- Estimated doors, fire bays and aprons from Overture and © OSM contributors (ODbL, 123896936, 1507250265, 233806939, 1098308105, 234579216), checked against USDA NAIP and USGS (public domain), linked below.
+- Estimated entrances, grades and roof sections from [USGS aerials](https://basemap.nationalmap.gov/arcgis/rest/services/USGSImageryOnly/MapServer) (public domain) and [© OpenStreetMap contributors](https://osm.org/copyright) (ODbL, 234177244, 234177570, 123742078, 237600662, 234566817, 234579216), with the arena label corrected on 238463654.
+- Estimated tree groups, height, spacing and species on Mahogany Ridge, Alpenglow Way and Bob Adams Drive from Meta/WRI CHMv2 (CC BY 4.0), USGS aerials (public domain) and © OpenStreetMap contributors (ODbL, 1213447733, 17139054, 238388445, 238388537, 17137945, 234177243, 1508977384), linked below.
+- Estimated grips, sleeves and dash shading compared with [Ten and Two](https://commons.wikimedia.org/wiki/File:Ten_and_Two.jpg) by Eric (CC BY 2.0).
+- Estimated school steps, shed rows, tree beds and door gaps from [Overture](https://overturemaps.org/) and [OSM contributors](https://osm.org/copyright) (ODbL, 234566817, 233803729, 236588710, 238463851), checked against [USGS](https://basemap.nationalmap.gov/arcgis/rest/services/USGSImageryOnly/MapServer) (public domain) and [Samenwerking Beeldmateriaal](https://www.pdok.nl/) (2024, CC BY).
+- Estimated dry grass, lot edges and airstrip widths (30 m runway, 15 m taxiway) from USGS [aerials](https://basemap.nationalmap.gov/arcgis/rest/services/USGSImageryOnly/MapServer) (public domain) and [© OpenStreetMap contributors](https://osm.org/copyright) (ODbL), with lot checks in Detroit and Seattle.
+- Estimated low crowns, heights, spacing and species from Meta/WRI CHMv2 (CC BY 4.0, imagery © 2016 Vantor, accessed 26 Dec 2026), USDA/USGS aerials and 3DEP 13TCE4779/4484/4584 (public domain) and © OpenStreetMap contributors (ODbL, 17139054, 238388492, 238388537, 17137945, 234177243, 17136593, 17138854), linked below.
+- Estimated the uphill ballroom return, lobby spacing and Rendezvous gable and finish using USGS The National Map aerials (public domain, https://basemap.nationalmap.gov/arcgis/rest/services/USGSImageryOnly/MapServer) for roof outlines, and fitted the hillside house site to USGS 3DEP ground samples (public domain, DEM below).
+- Tree cover and road surface comparison at Lincoln Avenue, katkimchee https://commons.wikimedia.org/?curid=4883259 (CC BY 2.0).
+- Estimated grades and banks on Burgess Creek Road, its service drive and BC Ski Way, plus the ski line and width, from USGS 3DEP and aerials (public domain, below) and © OpenStreetMap contributors (ODbL, below) 17139047, 17139479, 252080850 and 1303322157.
+- Lanes OSM (ODbL) 622965425 1264150715 1264150717 116674777 623347630 17140748, shared turns on 1436493347 from USDA NAIP 2023 (PD), widths and two lanes on 17140732 estimated from USDA/USGS (PD) and Beall (CC BY 4.0), all below.
+- Tree sites, heights & species estimated from Meta/WRI CHMv2 (CC BY 4.0), USGS aerials & 3DEP 13TCE4584/4589/4187 (public domain), OSM (ODbL, 17138854,17141107,17141111,17140732,17140748,623979477,17140874,255755674,17139533,273891628,1576344088).
+- Park label, estimated shop, tree and hospital offsets from USGS (public domain), OSM (ODbL, 236588708, 234283421) and Kevinfonger https://commons.wikimedia.org/wiki/File:UCHealth_Yampa_Valley_Medical_Center.jpg (CC BY-SA 4.0, visual only).
+- Estimated the junior booth, Ski Trail façade and tree positions, species and heights along banks and trails from Howelsen photos (CC BY-SA 2.0 and 3.0, visual only), USGS aerials (public domain), CHMv2 (CC BY 4.0) and OSM (ODbL, 234177409, 17138113, 17138902, 17141057, 17141238, 255756171, 1002206022, 376743422, 795362439, 238398866, 795427469, 237730157) below.
+- Trades from © OpenStreetMap contributors (ODbL, https://osm.org/copyright) 153023726, 8861499577 and 8861499599, with displays and doors estimated.
+- Roads from © OpenStreetMap contributors (ODbL, https://osm.org/copyright) 17140613, 1465436104, 17138990, 234462691, 622990993, 622991000, 623347605, 623347630 and 229486223, with widths, grades, rails and extra lane direction estimated from USGS aerials and USDA NAIP 2023 (both public domain, links below).
+- Core Trail, Walton Creek and Eleventh use OSM (ODbL, below) 255756171, 1174428834, 116674802, 229486223, 512710829, 512937461, 1163126779, 1163126777, 992558302, 237694553 and 622965425, USGS aerials and the Soda Creek photo below, with hill limits, clearance, creek banks, rails and crosswalk placement estimated.
+- Tree positions and species, beds and bay widths estimated from USDA/USGS aerials (public domain, below), © OpenStreetMap contributors (ODbL, below) 1006469295/229487486/260962405/462926474/470181635 and Meta & WRI [CHMv2](https://registry.opendata.aws/dataforgood-fb-forestsv2/) 2026, imagery © 2016 Vantor ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), accessed 25 Dec 2026).
+- Roofs and slopes use USGS 3DEP [CO_CONMGaps_D24](https://www.sciencebase.gov/catalog/item/6ae3f3fa1ba49b37d81f5915) 13TCE4383/4482/4483/4484/4583/4679/4680/4779/4780 and [DEM](https://elevation.nationalmap.gov/arcgis/rest/services/3DEPElevation/ImageServer) (public domain) on Overture outlines (ODbL), with fitted terrain, ridges, eaves, one height per stepped roof and estimated storeys.
+- Skier turns, poses, gear and spray estimated from woodypino (CC0, https://commons.wikimedia.org/wiki/File:Austrian_Skier_Demonstrating_Correct_carving_form.jpg) and Charles J Sharp (CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Skier-carving-a-turn.jpg), track shading from Chianti (CC BY 3.0, https://commons.wikimedia.org/wiki/File:Carving_tracks_snow.jpg).
+- Skiers use the ODbL run and lift survey and hill views below for spacing, and MarkBuckawicki, https://commons.wikimedia.org/wiki/File:Skiers_on_chairlift.JPG (CC0) for seating, with speeds, groups, loading areas, powder drag and Saturday turnout by day and night estimated.
+- Station clearings and grades from © OpenStreetMap contributors (ODbL, https://osm.org/copyright), ways 144863542, 51722279, 237539245, 237539248, 238465888, 252080854, 376743426, 376743443 and 376743436, and USGS aerials (public domain, https://basemap.nationalmap.gov/arcgis/rest/services/USGSImageryOnly/MapServer), with hut positions, dimensions, roofs, trim and ski detours estimated.
+- **ninth, doors, parking, transit, square, yampa** — © OpenStreetMap contributors, https://www.openstreetmap.org/copyright (ODbL). Ways and nodes used. Ninth: 234301619 (footprint, two storeys, frontage), 234301588, node 13777630301. Doors: arena 238463654, post office 153023729 and node 6377158934, Natural Grocers 693593254, Third Street 17139598. Parking: Lincoln 622965425, bus stops 8863641511, 8863641512, 8863641514 and 8863641515. Transit: Stockbridge 5012803626, 8863641504, 234162127, 361434495 and 1465436105, Gondola 8863645646, 13776362113, 1506000547, 9170508137 and 237710176. Square: the lifts 1519954196, 51722270 and 17138113. Yampa: 250661107, 17138950, 234301571, 234301636, 234177231, node 8855388998.
+- The same six. USDA and USGS, The National Map aerial photography, as above (public domain), for approaches, setbacks and the walk along the slope. Jeffrey Beall's two downtown photographs (below), viewed for storefront scale, shadows and parked cars. katkimchee, https://commons.wikimedia.org/wiki/File:Steamboat_Springs_downtown.jpg (CC BY 2.0), for awnings. Miscellaneous contributor, https://commons.wikimedia.org/wiki/File:Ski_Lift_at_Steamboat_Springs.jpg (CC0 1.0), for cabins against snow. Heights, windows, doors, awnings, colours, displays, bench bays, stop boards, the direction boards and the number of parked cars in winter are estimates.
+- **jumps** © OpenStreetMap contributors (ODbL 1.0) for axes https://osm.org/way/1299768885 https://osm.org/way/1299768884 and edges https://osm.org/way/435742416 https://osm.org/way/435742414, sherrymain https://commons.wikimedia.org/wiki/File:Howelsen_Hill_01.jpg (CC BY-SA 2.0) for runout and lifts. Grooming and the horizontal distance to each K point along the landing rails are estimated.
+- Ski runs, glades, jumps, cat tracks and pylons from © OpenStreetMap contributors (ODbL), via Overpass 25 Dec 2026, including 1342572385, 1246223456, 202360995, 202361007, 202361002 and 144866036, with widths inferred from forest gaps and boundaries, grooming, signs and tower spans estimated.
+- **sixth** [234301644](https://osm.org/way/234301644) (© OpenStreetMap contributors, ODbL 1.0) sets the footprint and Jeffrey Beall’s [photo](https://commons.wikimedia.org/wiki/File:Steamboat_Springs_Downtown_Historic_District.JPG) (CC BY 4.0) guides façade and height estimates.
+- Jetpack City contributors, https://github.com/dannomayernotabot/jetpack-city (MIT). Original models, animation and viewpoints.
+- © OpenStreetMap contributors (ODbL), via OpenFreeMap. Streets, trailheads, shops, pool outlines, lift alignments and forest edges. The lift lines and clearings are in public/steamboat/lifts.json.
+- **fifth** © OpenStreetMap contributors (ODbL 1.0) for [span](https://osm.org/way/116674799), [park](https://osm.org/way/17141080)/[town](https://osm.org/way/1164018680) joins and [dead end](https://osm.org/way/992526101), USDA/USGS aerial, as above (public domain), for banks.
+- Overture Maps Foundation, https://docs.overturemaps.org/guides/buildings/ (ODbL). Footprints, including the hotel courts and wings.
+- USGS, as above (public domain USGS imagery). Checked the jump layout and edges of the summer mats.
+- Jeffrey Beall, https://commons.wikimedia.org/wiki/File:Howelsen_Hill_Ski_Area.JPG (CC BY-SA 3.0). Visual reference only.
+- Steamboat Springs Winter Sports Club, https://www.sswsc.org/programs/u10-ski-jumping/ and https://www.sswsc.org/event/ski-jumping-and-nordic-combined-winter-start-u-s-cup-opener/ and Ski Jumping Hill Archive, https://www.skisprungschanzen.com/ (published jump sizes only).
+- National Park Service, https://npgallery.nps.gov/NRHP/GetAsset/NRHP/14000387_text (historic district inventory, building facts only). Compared both sides of Lincoln from Fifth through Eleventh with the building descriptions and Alexis Eiland’s 2012 photographs (photo log 1–52). Used as visual references only.
+- Wild Yampa, river map of the Steamboat reach, https://guides.wildyampa.com/steamboat-reach/ (location reference only). Warm riverbank by Dr. Rich Weiss Park.
+- City of Steamboat Springs, https://www.steamboatsprings.net/AgendaCenter/ViewFile/Agenda/_01252018-697 (Planning Commission packet, January 25, 2018, FDP-17-06, public record, building facts only). Tower height, entrance orientation, steel, wood and bronze finishes.
+- Old Town Hot Springs, https://oldtownhotsprings.org/soaking-pools/ and https://oldtownhotsprings.org/renovations/ (pool types and eight lap lanes, facts only). Checked the footprint against the USGS aerial.
+- Jason Cipriani, https://commons.wikimedia.org/wiki/File:GlenwoodSprings_HotSpringsPool_Mar2014.jpg (CC BY 2.0). Colorado winter reference for water colour and swimmers at a different mineral pool.
+- Jeffrey Beall, as above and https://commons.wikimedia.org/wiki/File:Mount_Werner.JPG (CC BY 4.0). Street proportions, storefronts and the skyline.
+- Matthew Trump, https://commons.wikimedia.org/wiki/File:DSCN7433_rabbitearsmotel_e_600.jpg (CC BY-SA 3.0). Pink motel sign, reference only.
+- Main Street Steamboat, https://steamboat.mainstreetsteamboat.com/ and Steamboat Springs Chamber, https://www.steamboatchamber.com/ (business names and addresses only). The book cites individual directories, businesses and map features. No artwork or logos.
+- Miscellaneous contributor, https://commons.wikimedia.org/wiki/File:View_from_Mountain_at_Steamboat_Springs.jpg (CC0). Winter treeline and valley reference. The woodland strips use OSM forest edges and USGS imagery as above.
+- Carol M. Highsmith, Gates Frontiers Fund Colorado Collection, Library of Congress, https://commons.wikimedia.org/wiki/File:Tubing_on_the_Yampa_River_in_Steamboat_Springs,_Colorado_LCCN2015633724.tif (public domain). River width and floating posture. Bridge paint, https://loc.gov/item/2015633725/ and 2015633727.
+- katkimchee, https://commons.wikimedia.org/wiki/File:Steamboat_Springs_C-Hole.jpg (CC BY 2.0). Exposed gravel and bank vegetation, visual reference only.
+- Dicklyon, https://commons.wikimedia.org/wiki/File:Soda_Creek_at_Yampa_River_confluence.jpg and Ranugad, https://commons.wikimedia.org/wiki/File:Richieweiss.jpg (CC BY-SA 4.0). Reference for rocks, railings and vegetation along the river.
+- USGS 3D Elevation Program, https://www.usgs.gov/3d-elevation-program, laser scan CO_CONMGaps_D24, tile 13TCE4483 (public domain). Roofs, porches and trees along Aspen Street.
+- USGS 3D Elevation Program, the same laser scan, tiles 13TCE4483 and 13TCE4580, and the aerials of The National Map (public domain). Street trees on Lincoln, the wood around the jumps, the outlines and roofs of the barn and of the everyday shops.
+- National Register of Historic Places, form 14000387 (as above), for the courthouse, the depot and the shops around them.
+- Jeffrey Beall, https://commons.wikimedia.org/wiki/File:Steamboat_Springs_Depot.JPG, https://commons.wikimedia.org/wiki/File:Routt_County_National_Bank_Building.JPG, https://commons.wikimedia.org/wiki/File:Maxwell_Building.JPG and, under the same name of the place, the Chamber of Commerce Building and the First National Bank Building (CC BY-SA 3.0). Window groups, arches and brick trim, visual reference only.
+- Rory Clow, 'Winter Carnival in Steamboat Springs.jpg' on Wikimedia Commons (CC BY-SA 4.0). Lanterns and lit trees on Lincoln, visual reference only.
+- Carol M. Highsmith, Library of Congress, LCCN2015633731 (the courthouse and the open side of Lincoln), LCCN2015633755, LCCN2015633756 and LCCN2015632925 (public domain). Old town fronts, the rodeo grounds and the barn.
+- Lift facts only: https://liftblog.com/ (Steamboat Gondola, Wild Blue Gondola I, Christie Peak Express), https://www.steamboatpilot.com/ (the Wild Blue cabins, the rodeo grounds) and https://www.steamboatradio.com/ (January 23, 2022, the Barrows chairlift).
+- Fish Creek Falls, photographs on Wikimedia Commons, visual reference only: Mike Lewinski, pdsphil and Heath Cajandig (CC BY 2.0), KimonBerlin (CC BY-SA 2.0), Roy Brumback (CC BY-SA 3.0), Paulmcdonald (CC BY-SA 4.0).
+- The Steamboat barn, photographs on Wikimedia Commons, visual reference only: Murray Foubister (CC BY-SA 2.0), Nathan Anderson (CC0), Jeffrey Beall, 'Mount Werner' (CC BY 4.0).
+- Ice rinks elsewhere, on Wikimedia Commons, for boards, glass and lamps: Ciara Ni Riain, Aarhus (CC BY-SA 4.0) and Accuruss, Kelowna (CC BY-SA 3.0).
+- City of Steamboat Springs, public GIS layers (building outlines of 2003, year built, and the 10 cm aerial of 2016, offered for reference) and the Historic Preservation Design Guidelines of 2025 (facts only), with OpenStreetMap for outlines. Roof coverings, drives, walks, fences, poles and tree types on Aspen Street, and the house types and porch lamps of Old Town. No map, photo or text from the city is in the game.
+- Lincoln Avenue shopfronts. USGS 3D Elevation Program, as above, CO_CONMGaps_D24 tile 13TCE4483 (public domain), for roof levels relative to the street. © OpenStreetMap contributors (ODbL), for shop outlines and the three floors of Howelsen Place. National Park Service, as above, section 7 (building facts only), for storeys, materials, porches, signs and cornices. City of Steamboat Springs, https://steamboatsprings.net/AgendaCenter/ViewFile/Agenda/_06282018-869#page=121 (public record, former office use at Fourth only).
+- Main Street Steamboat, https://steamboat.mainstreetsteamboat.com/gateway/, Steamboat Springs Chamber, https://www.steamboatchamber.com/listing/mambo/385/, Title Company of the Rockies, https://www.titlecorockies.com/locations/steamboatsprings and One Stop Ski & Cycle, https://onestopskiandcycle.com/contact/ (public business names and locations only). All lettering and fittings drawn here.
+
+- Square ground and roofs from USGS 3DEP (above) 13TCE4780/4680/4779/4679 and USDA NAIP 2023 https://planetarycomputer.microsoft.com/dataset/naip (public domain), OSM 1212362004/1212362003/915050169/237710146/237710156/1447994460 (ODbL), lodge gables from William J Sisti https://commons.wikimedia.org/?curid=142977445 (CC BY-SA 2.0, visual), storeys, finishes and balconies estimated.
+- Lodge finishes, gables and balconies estimated from USGS aerials (public domain, above), William J Sisti https://commons.wikimedia.org/?curid=142977472 (CC BY-SA 2.0, visual only) and © OpenStreetMap contributors (ODbL, https://osm.org/copyright) ways 237600663, 237600664, 237600650, 237600665, 237600645, 237710162 and 1508568716.
+
+THREE
+The MIT License
+
+Copyright © 2010-2026 three.js authors
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in
+all copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN
+THE SOFTWARE.
+
+EARCUT
+ISC License
+
+Copyright (c) 2026, Mapbox
+
+Permission to use, copy, modify, and/or distribute this software for any purpose
+with or without fee is hereby granted, provided that the above copyright notice
+and this permission notice appear in all copies.
+
+THE SOFTWARE IS PROVIDED "AS IS" AND THE AUTHOR DISCLAIMS ALL WARRANTIES WITH
+REGARD TO THIS SOFTWARE INCLUDING ALL IMPLIED WARRANTIES OF MERCHANTABILITY AND
+FITNESS. IN NO EVENT SHALL THE AUTHOR BE LIABLE FOR ANY SPECIAL, DIRECT,
+INDIRECT, OR CONSEQUENTIAL DAMAGES OR ANY DAMAGES WHATSOEVER RESULTING FROM LOSS
+OF USE, DATA OR PROFITS, WHETHER IN AN ACTION OF CONTRACT, NEGLIGENCE OR OTHER
+TORTIOUS ACTION, ARISING OUT OF OR IN CONNECTION WITH THE USE OR PERFORMANCE OF
+THIS SOFTWARE.
+
+PBF
+Copyright (c) 2026, Mapbox
+All rights reserved.
+
+Redistribution and use in source and binary forms, with or without
+modification, are permitted provided that the following conditions are met:
+
+* Redistributions of source code must retain the above copyright notice, this
+  list of conditions and the following disclaimer.
+
+* Redistributions in binary form must reproduce the above copyright notice,
+  this list of conditions and the following disclaimer in the documentation
+  and/or other materials provided with the distribution.
+
+* Neither the name of pbf nor the names of its
+  contributors may be used to endorse or promote products derived from
+  this software without specific prior written permission.
+
+THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS "AS IS"
+AND ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT LIMITED TO, THE
+IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR A PARTICULAR PURPOSE ARE
+DISCLAIMED. IN NO EVENT SHALL THE COPYRIGHT HOLDER OR CONTRIBUTORS BE LIABLE
+FOR ANY DIRECT, INDIRECT, INCIDENTAL, SPECIAL, EXEMPLARY, OR CONSEQUENTIAL
+DAMAGES (INCLUDING, BUT NOT LIMITED TO, PROCUREMENT OF SUBSTITUTE GOODS OR
+SERVICES; LOSS OF USE, DATA, OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER
+CAUSED AND ON ANY THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY,
+OR TORT (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE
+OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
+
+@MAPBOX/VECTOR-TILE
+Copyright (c) 2024, Mapbox
+
+All rights reserved.
+
+Redistribution and use in source and binary forms, with or without modification,
+are permitted provided that the following conditions are met:
+
+    * Redistributions of source code must retain the above copyright notice,
+      this list of conditions and the following disclaimer.
+    * Redistributions in binary form must reproduce the above copyright notice,
+      this list of conditions and the following disclaimer in the documentation
+      and/or other materials provided with the distribution.
+    * Neither the name of Mapbox nor the names of its contributors
+      may be used to endorse or promote products derived from this software
+      without specific prior written permission.
+
+THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS
+"AS IS" AND ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT
+LIMITED TO, THE IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR
+A PARTICULAR PURPOSE ARE DISCLAIMED. IN NO EVENT SHALL THE COPYRIGHT OWNER OR
+CONTRIBUTORS BE LIABLE FOR ANY DIRECT, INDIRECT, INCIDENTAL, SPECIAL,
+EXEMPLARY, OR CONSEQUENTIAL DAMAGES (INCLUDING, BUT NOT LIMITED TO,
+PROCUREMENT OF SUBSTITUTE GOODS OR SERVICES; LOSS OF USE, DATA, OR
+PROFITS; OR BUSINESS INTERRUPTION) HOWEVER CAUSED AND ON ANY THEORY OF
+LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT (INCLUDING
+NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE OF THIS
+SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
+
+@MAPBOX/POINT-GEOMETRY
+Copyright (c) 2024, Mapbox
+
+Permission to use, copy, modify, and/or distribute this software for any
+purpose with or without fee is hereby granted, provided that the above
+copyright notice and this permission notice appear in all copies.
+
+THE SOFTWARE IS PROVIDED "AS IS" AND THE AUTHOR DISCLAIMS ALL WARRANTIES
+WITH REGARD TO THIS SOFTWARE INCLUDING ALL IMPLIED WARRANTIES OF
+MERCHANTABILITY AND FITNESS. IN NO EVENT SHALL THE AUTHOR BE LIABLE FOR
+ANY SPECIAL, DIRECT, INDIRECT, OR CONSEQUENTIAL DAMAGES OR ANY DAMAGES
+WHATSOEVER RESULTING FROM LOSS OF USE, DATA OR PROFITS, WHETHER IN AN
+ACTION OF CONTRACT, NEGLIGENCE OR OTHER TORTIOUS ACTION, ARISING OUT OF
+OR IN CONNECTION WITH THE USE OR PERFORMANCE OF THIS SOFTWARE.
+
+@FONTSOURCE-VARIABLE/OVERPASS
+Copyright 2021 The Overpass Project Authors (https://github.com/RedHatOfficial/Overpass) Overpass-Italic[wght].ttf: Copyright 2021 The Overpass Project Authors (https://github.com/RedHatOfficial/Overpass)
+
+This Font Software is licensed under the SIL Open Font License, Version 1.1.
+This license is copied below, and is also available with a FAQ at:
+http://scripts.sil.org/OFL
+
+
+-----------------------------------------------------------
+SIL OPEN FONT LICENSE Version 1.1 - 26 February 2007
+-----------------------------------------------------------
+
+PREAMBLE
+The goals of the Open Font License (OFL) are to stimulate worldwide
+development of collaborative font projects, to support the font creation
+efforts of academic and linguistic communities, and to provide a free and
+open framework in which fonts may be shared and improved in partnership
+with others.
+
+The OFL allows the licensed fonts to be used, studied, modified and
+redistributed freely as long as they are not sold by themselves. The
+fonts, including any derivative works, can be bundled, embedded,
+redistributed and/or sold with any software provided that any reserved
+names are not used by derivative works. The fonts and derivatives,
+however, cannot be released under any other type of license. The
+requirement for fonts to remain under this license does not apply
+to any document created using the fonts or their derivatives.
+
+DEFINITIONS
+"Font Software" refers to the set of files released by the Copyright
+Holder(s) under this license and clearly marked as such. This may
+include source files, build scripts and documentation.
+
+"Reserved Font Name" refers to any names specified as such after the
+copyright statement(s).
+
+"Original Version" refers to the collection of Font Software components as
+distributed by the Copyright Holder(s).
+
+"Modified Version" refers to any derivative made by adding to, deleting,
+or substituting -- in part or in whole -- any of the components of the
+Original Version, by changing formats or by porting the Font Software to a
+new environment.
+
+"Author" refers to any designer, engineer, programmer, technical
+writer or other person who contributed to the Font Software.
+
+PERMISSION & CONDITIONS
+Permission is hereby granted, free of charge, to any person obtaining
+a copy of the Font Software, to use, study, copy, merge, embed, modify,
+redistribute, and sell modified and unmodified copies of the Font
+Software, subject to the following conditions:
+
+1) Neither the Font Software nor any of its individual components,
+in Original or Modified Versions, may be sold by itself.
+
+2) Original or Modified Versions of the Font Software may be bundled,
+redistributed and/or sold with any software, provided that each copy
+contains the above copyright notice and this license. These can be
+included either as stand-alone text files, human-readable headers or
+in the appropriate machine-readable metadata fields within text or
+binary files as long as those fields can be easily viewed by the user.
+
+3) No Modified Version of the Font Software may use the Reserved Font
+Name(s) unless explicit written permission is granted by the corresponding
+Copyright Holder. This restriction only applies to the primary font name as
+presented to the users.
+
+4) The name(s) of the Copyright Holder(s) or the Author(s) of the Font
+Software shall not be used to promote, endorse or advertise any
+Modified Version, except to acknowledge the contribution(s) of the
+Copyright Holder(s) and the Author(s) or with their explicit written
+permission.
+
+5) The Font Software, modified or unmodified, in part or in whole,
+must be distributed entirely under this license, and must not be
+distributed under any other license. The requirement for fonts to
+remain under this license does not apply to any document created
+using the Font Software.
+
+TERMINATION
+This license becomes null and void if any of the above conditions are
+not met.
+
+DISCLAIMER
+THE FONT SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND,
+EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO ANY WARRANTIES OF
+MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT
+OF COPYRIGHT, PATENT, TRADEMARK, OR OTHER RIGHT. IN NO EVENT SHALL THE
+COPYRIGHT HOLDER BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY,
+INCLUDING ANY GENERAL, SPECIAL, INDIRECT, INCIDENTAL, OR CONSEQUENTIAL
+DAMAGES, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING
+FROM, OUT OF THE USE OR INABILITY TO USE THE FONT SOFTWARE OR FROM
+OTHER DEALINGS IN THE FONT SOFTWARE.

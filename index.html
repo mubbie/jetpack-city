@@ -1,0 +1,286 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <script type="module" crossorigin src="./assets/first-DWWPnSuM.js"></script>
+
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#3f7fc4">
+<title>Jetpack City</title>
+<meta name="description" content="Bike or fly a jetpack through Seattle, or go back to a place you love in any city. Built live in your browser from open map data.">
+<meta property="og:title" content="Jetpack City">
+<meta property="og:description" content="Bike or fly a jetpack through Seattle, or go back to a place you love in any city.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://dannomayernotabot.github.io/jetpack-city/">
+<meta property="og:image" content="https://dannomayernotabot.github.io/jetpack-city/share-jetpack.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Flying a jetpack past the Space Needle in Seattle, with Mount Rainier behind downtown">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="./icon.svg" type="image/svg+xml">
+<link rel="preload" href="https://tiles.openfreemap.org/planet" as="fetch" crossorigin>
+<link rel="preconnect" href="https://s3.amazonaws.com" crossorigin>
+<link rel="preconnect" href="https://tiles.mapterhorn.com" crossorigin>
+<link rel="preconnect" href="https://overturemaps-extras-us-west-2.s3.us-west-2.amazonaws.com" crossorigin>
+  <script type="module" crossorigin src="./assets/index-CRSwEgR_.js"></script>
+  <link rel="modulepreload" crossorigin href="./assets/first-DWWPnSuM.js">
+  <link rel="modulepreload" crossorigin href="./assets/models-Db9SH5-L.js">
+  <link rel="modulepreload" crossorigin href="./assets/materials-Bpq2SoUo.js">
+  <link rel="modulepreload" crossorigin href="./assets/marks-faw5vuvd.js">
+  <link rel="modulepreload" crossorigin href="./assets/floor-CIglBwrQ.js">
+  <link rel="modulepreload" crossorigin href="./assets/many-Cc4qEWu5.js">
+  <link rel="modulepreload" crossorigin href="./assets/cars-C-ZyMF25.js">
+  <link rel="modulepreload" crossorigin href="./assets/manner-Da8f87g2.js">
+  <link rel="modulepreload" crossorigin href="./assets/water-BEGOh64s.js">
+  <link rel="modulepreload" crossorigin href="./assets/geom-D75l2CHM.js">
+  <link rel="modulepreload" crossorigin href="./assets/lamps-DnEinEBf.js">
+  <link rel="modulepreload" crossorigin href="./assets/people-CTHm2ffd.js">
+  <link rel="modulepreload" crossorigin href="./assets/walkers-BHepCIts.js">
+  <link rel="modulepreload" crossorigin href="./assets/turf-DBTneQW3.js">
+  <link rel="modulepreload" crossorigin href="./assets/around-JlFQBXzr.js">
+  <link rel="modulepreload" crossorigin href="./assets/fields-CATG8BlB.js">
+  <link rel="stylesheet" crossorigin href="./assets/index-DYs8Vsbp.css">
+</head>
+<body>
+<noscript><p style="padding:2rem">Jetpack City builds the streets with JavaScript. Please turn it on.</p></noscript>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="i-search" viewBox="0 0 20 20"><circle cx="9" cy="9" r="5.25"/><path d="m13 13 3.75 3.75"/></symbol>
+  <symbol id="i-down" viewBox="0 0 20 20"><path d="m6 8 4 4 4-4"/></symbol>
+  <symbol id="i-up" viewBox="0 0 20 20"><path d="m6 12 4-4 4 4"/></symbol>
+  <symbol id="i-more" viewBox="0 0 20 20"><path d="M4 6h12M4 10h12M4 14h12"/></symbol>
+  <symbol id="i-left" viewBox="0 0 20 20"><path d="m12 5-5 5 5 5"/></symbol>
+  <symbol id="i-right" viewBox="0 0 20 20"><path d="m8 5 5 5-5 5"/></symbol>
+  <symbol id="i-expand" viewBox="0 0 20 20"><path d="M11.75 4h4.25v4.25M15.75 4.25 11.25 8.75M8.25 16H4v-4.25M4.25 15.75l4.5-4.5"/></symbol>
+  <symbol id="i-plus" viewBox="0 0 20 20"><path d="M10 4.5v11M4.5 10h11"/></symbol>
+  <symbol id="i-minus" viewBox="0 0 20 20"><path d="M4.5 10h11"/></symbol>
+  <symbol id="i-here" viewBox="0 0 20 20"><path d="M16.5 3.5 3.25 8.75 9 11l2.25 5.75Z"/></symbol>
+  <symbol id="i-hold" viewBox="0 0 20 20"><circle cx="10" cy="10" r="7"/><circle cx="10" cy="10" r="3" fill="currentColor"/></symbol>
+  <symbol id="i-slide" viewBox="0 0 20 20"><path d="M2.5 10h15M6 6.5 2.5 10 6 13.5m8-7 3.5 3.5-3.5 3.5"/></symbol>
+  <symbol id="i-brake" viewBox="0 0 20 20"><path d="M10 3v13m-4-4 4 4 4-4"/></symbol>
+  <symbol id="i-fast" viewBox="0 0 20 20"><path d="m4 6 4 4-4 4m7-8 4 4-4 4"/></symbol>
+  <symbol id="i-close" viewBox="0 0 20 20"><path d="m5.5 5.5 9 9m0-9-9 9"/></symbol>
+  <symbol id="i-tag" viewBox="0 0 20 20"><path d="M3.5 9.6V4.5a1 1 0 0 1 1-1h5.1a1.5 1.5 0 0 1 1.06.44l5.4 5.4a1.5 1.5 0 0 1 0 2.12l-4.6 4.6a1.5 1.5 0 0 1-2.12 0l-5.4-5.4A1.5 1.5 0 0 1 3.5 9.6Z"/><circle cx="7" cy="7" r="1"/></symbol>
+  <symbol id="i-pin" viewBox="0 0 20 20"><path d="M10 17.25s5.25-4.6 5.25-8.75a5.25 5.25 0 0 0-10.5 0c0 4.15 5.25 8.75 5.25 8.75Z"/><circle cx="10" cy="8.5" r="1.9"/></symbol>
+  <symbol id="i-snow" viewBox="0 0 20 20"><path d="M10 2v16M3 6l14 8M3 14l14-8M8 3.5l2 2 2-2M8 16.5l2-2 2 2M3 8.4l2.9-.8-.8-2.8M17 11.6l-2.9.8.8 2.8M5.1 15.2l.8-2.8-2.9-.8M14.9 4.8l-.8 2.8 2.9.8"/></symbol>
+  <symbol id="i-sun" viewBox="0 0 20 20"><circle cx="10" cy="10" r="3.1"/><path d="M10 2.75v1.5m0 11.5v1.5M2.75 10h1.5m11.5 0h1.5M4.9 4.9l1.05 1.05m8.1 8.1 1.05 1.05m0-10.2-1.05 1.05m-8.1 8.1L4.9 15.1"/></symbol>
+  <symbol id="i-rain" viewBox="0 0 20 20"><path d="M6 12.250a3.250 3.250 0 0 1-.250-6.500 4.500 4.500 0 0 1 8.650.900 2.850 2.850 0 0 1-.400 5.600ZM7 14.500l-.900 2.250M10.500 14.500l-.900 2.250M14 14.500l-.900 2.250"/></symbol>
+  <symbol id="i-moon" viewBox="0 0 20 20"><path d="M16.25 11.7A6.6 6.6 0 0 1 8.3 3.75a6.6 6.6 0 1 0 7.95 7.95Z"/></symbol>
+  <symbol id="i-sound" viewBox="0 0 20 20"><path d="M3.25 8v4h2.5l3.75 3V5L5.75 8Zm9.5-.25a3.2 3.2 0 0 1 0 4.5m2-6.5a6 6 0 0 1 0 8.5"/></symbol>
+  <symbol id="i-mute" viewBox="0 0 20 20"><path d="M3.25 8v4h2.5l3.75 3V5L5.75 8Zm9.75.25 3.5 3.5m0-3.5-3.5 3.5"/></symbol>
+  <symbol id="i-bell" viewBox="0 0 20 20"><path d="M5 13.75V9a5 5 0 0 1 10 0v4.75m-11.5 0h13M8.5 16.5h3M10 4V2.75"/></symbol>
+  <symbol id="i-bike" viewBox="0 0 20 20"><circle cx="5" cy="13" r="2.750"/><circle cx="15" cy="13" r="2.750"/><path d="m5 13 2.700-5.250h5L10 13Zm7.700-5.250L15 13m-2.300-5.250L12 5.250h1.750M6.500 6h2.400m-1.200 1.750L7 6"/></symbol>
+  <symbol id="i-scooter" viewBox="0 0 20 20"><circle cx="4.500" cy="15" r="1.750"/><circle cx="15.500" cy="15" r="1.750"/><path d="M6.250 14.500h5.250L14 4.500M11.750 4.500H14.500M14 5l1.500 8.250"/></symbol>
+  <symbol id="i-pack" viewBox="0 0 20 20"><path d="M4.500 6a2.250 2.250 0 0 1 4.500 0v5.500H4.500ZM11 6a2.250 2.250 0 0 1 4.500 0v5.500H11ZM9 6.750h2M9 9.500h2M5.750 11.500l-.500 1.750h3l-.500-1.750M12.250 11.500l-.500 1.750h3l-.500-1.750M6.750 15v2.500M13.250 15v2.500"/></symbol>
+  <symbol id="i-eye" viewBox="0 0 20 20"><path d="M2.750 10S5.400 5.250 10 5.250 17.250 10 17.250 10 14.600 14.750 10 14.750 2.750 10 2.750 10Z"/><circle cx="10" cy="10" r="2.100"/></symbol>
+  <symbol id="i-back" viewBox="0 0 20 20"><path d="M7 4.75 3.75 8 7 11.25M3.75 8h8.5a3.75 3.75 0 0 1 0 7.5H8"/></symbol>
+  <symbol id="i-link" viewBox="0 0 20 20"><path d="M8.5 11.5a3 3 0 0 0 4.3.1l2.6-2.6a3 3 0 0 0-4.3-4.3l-.9.9m1.3 2.9a3 3 0 0 0-4.3-.1L4.6 11a3 3 0 0 0 4.3 4.3l.9-.9"/></symbol>
+  <symbol id="i-museum" viewBox="0 0 20 20"><path d="M3.25 7.5 10 3.75l6.75 3.75ZM5.25 7.5v6.25m3.2-6.25v6.25m3.1-6.25v6.25m3.2-6.25v6.25M3.25 16.25h13.5"/></symbol>
+  <symbol id="i-park" viewBox="0 0 20 20"><path d="M10 17V9.5m0 3.5 2.25-2.25M7 13.25a3.4 3.4 0 0 1-1.1-6.4 4.15 4.15 0 0 1 8.2 0 3.4 3.4 0 0 1-1.1 6.4Z"/></symbol>
+  <symbol id="i-tower" viewBox="0 0 20 20"><path d="M7 17.25V6.5L10 2.75l3 3.75v10.75M4.75 17.25h10.5M9 9h2m-2 2.75h2M9 14.5h2"/></symbol>
+  <symbol id="i-bridge" viewBox="0 0 20 20"><path d="M2.75 12.75h14.5M6 4.5v11.25M14 4.5v11.25M6 5.5c1.3 3.2 2.6 4.75 4 4.75s2.7-1.55 4-4.75M6 5.5c-.7 2.2-1.8 3.8-3.25 4.75M14 5.5c.7 2.2 1.8 3.8 3.25 4.75"/></symbol>
+  <symbol id="i-market" viewBox="0 0 20 20"><path d="M4.25 9.5v6.75h11.5V9.5M3 7.25l1.5-3.5h11l1.5 3.5a2.3 2.3 0 0 1-4.67 0 2.33 2.33 0 0 1-4.66 0A2.3 2.3 0 0 1 3 7.25ZM8.25 16.25v-4h3.5v4"/></symbol>
+  <symbol id="i-church" viewBox="0 0 20 20"><path d="M10 2.5v4M8.5 4h3M10 6.5 6 9.75v7h8v-7ZM8.75 16.75v-3a1.25 1.25 0 0 1 2.5 0v3M6 12l-2.75 1.75v3H6M14 12l2.75 1.75v3H14"/></symbol>
+  <symbol id="i-temple" viewBox="0 0 20 20"><path d="M10 2.75v1.5M3.5 8c2.8-.4 5-1.6 6.5-3.75C11.5 6.4 13.700 7.600 16.500 8ZM5.750 8v3M14.250 8v3M2.750 13c1.500-.200 2.700-.900 3.500-2h7.500c.800 1.100 2 1.800 3.500 2ZM5 13v3.750M15 13v3.750M8.500 16.750v-2.500h3v2.500"/></symbol>
+  <symbol id="i-mosque" viewBox="0 0 20 20"><path d="M10 3v1.750M5.500 11.250c0-3.250 2.250-4.250 4.500-6.500 2.250 2.250 4.500 3.250 4.500 6.500M4.250 11.250h11.500v5.500H4.250ZM8.500 16.750v-1.500a1.500 1.500 0 0 1 3 0v1.500"/></symbol>
+  <symbol id="i-castle" viewBox="0 0 20 20"><path d="M3.750 16.750V5.250h2V7h2V5.250h4.500V7h2V5.250h2v11.500ZM8.250 16.750V13.500a1.750 1.750 0 0 1 3.500 0v3.250M3.750 9.750h12.500"/></symbol>
+  <symbol id="i-stage" viewBox="0 0 20 20"><path d="M7.250 14.500V5.250l8-1.500v9.250M7.250 8.250l8-1.500"/><circle cx="5.500" cy="14.500" r="1.750"/><circle cx="13.500" cy="13" r="1.750"/></symbol>
+  <symbol id="i-stadium" viewBox="0 0 20 20"><ellipse cx="10" cy="7.750" rx="7" ry="3"/><path d="M3 7.750v4.750c0 1.650 3.100 3 7 3s7-1.350 7-3V7.750"/><ellipse cx="10" cy="7.750" rx="3.250" ry="1.100"/></symbol>
+  <symbol id="i-water" viewBox="0 0 20 20"><path d="M2.750 7c1.200 0 1.200 1 2.420 1s1.200-1 2.410-1 1.210 1 2.420 1 1.210-1 2.420-1 1.200 1 2.410 1 1.220-1 2.420-1M2.750 12c1.200 0 1.200 1 2.420 1s1.200-1 2.410-1 1.210 1 2.420 1 1.210-1 2.420-1 1.200 1 2.410 1 1.220-1 2.420-1"/></symbol>
+  <symbol id="i-square" viewBox="0 0 20 20"><path d="M3.750 7V3.750H7M13 3.750h3.250V7M16.250 13v3.250H13M7 16.250H3.750V13"/><circle cx="10" cy="10" r="2.250"/></symbol>
+  <symbol id="i-street" viewBox="0 0 20 20"><path d="M6.750 3.500 3.750 16.500M13.250 3.500l3 13M10 4v2.250M10 9v2.250M10 14v2.250"/></symbol>
+  <symbol id="i-monument" viewBox="0 0 20 20"><path d="M8 14.250 8.750 5 10 2.750 11.250 5 12 14.250M5.500 17h9M6.750 14.250h6.500V17h-6.500Z"/></symbol>
+  <symbol id="i-library" viewBox="0 0 20 20"><path d="M10 5.500C8.500 4.300 6.200 3.900 3.250 4.250v10.500c2.950-.350 5.250.050 6.750 1.250 1.500-1.200 3.800-1.600 6.750-1.250V4.250C13.800 3.900 11.500 4.300 10 5.500ZM10 5.500V16"/></symbol>
+  <symbol id="i-homes" viewBox="0 0 20 20"><path d="M2.750 16.250v-6L6.500 7l3.750 3.250v6ZM10.250 16.250h7v-9L13.250 3.750 9.750 6.900M5.500 16.250V13h2v3.250M13.500 9.750h.010M13.500 12.750h.010"/></symbol>
+  <symbol id="i-hill" viewBox="0 0 20 20"><path d="m2.500 15.750 5.250-9.500 3.250 5.750 1.750-2.750 4.750 6.500Z"/><circle cx="14" cy="5.250" r="1.500"/></symbol>
+  <symbol id="i-zoo" viewBox="0 0 20 20"><path d="M10 10c-2.300 0-4.250 2.300-4.250 4.250 0 1.300 1 1.900 2.100 1.700.8-.150 1.400-.350 2.150-.350s1.350.200 2.150.350c1.100.200 2.100-.400 2.100-1.700C14.250 12.300 12.300 10 10 10Z"/><circle cx="4.250" cy="9" r="1.250"/><circle cx="7.750" cy="5.500" r="1.400"/><circle cx="12.250" cy="5.500" r="1.400"/><circle cx="15.750" cy="9" r="1.250"/></symbol>
+  <symbol id="i-star" viewBox="0 0 20 20"><path d="m10 3 2.100 4.450 4.900.650-3.600 3.400.900 4.850L10 14l-4.300 2.350.900-4.850L3 8.100l4.900-.650Z"/></symbol>
+</svg>
+
+<canvas id="view" tabindex="0" aria-label="The city from the saddle of a bike"></canvas>
+
+<div id="labels" aria-hidden="true" hidden></div>
+<div id="cover" role="status">
+  <p id="brand">Jetpack City</p>
+  <h1 id="title">Seattle</h1>
+  <div id="track"><i id="gauge"></i></div>
+  <p id="status">Looking up the streets…</p>
+  <button id="again" class="button" hidden>Try again</button>
+  <p id="eased" hidden></p>
+</div>
+<script>
+// Says why the game does not start, and gets the new version when this page is an old one. It has to work without the game itself, and in words that old browsers know.
+(function () {
+  var cover = document.getElementById('cover'), track = document.getElementById('track'), status = document.getElementById('status'), again = document.getElementById('again');
+  var checking = false, asked = false, unsupported = false, late;
+  function retry() { location.reload(); }
+  function tell(text, button) {
+    clearTimeout(late);
+    status.textContent = text;
+    track.hidden = true;
+    again.hidden = !button;
+    again.addEventListener('click', retry);
+  }
+  if (!('noModule' in document.createElement('script'))) { tell('This browser is too old for the game. Update it or try another one.'); return; }
+  // Each new version takes the files of the last one off the server. On an old page no city can begin any more, however often one tries. Only the new page helps,
+  // and the address already names the place. The browser keeps with this address which versions were loaded again. So none reloads by itself twice, even if the server
+  // answers now with the old page and now with the new one. Whoever presses the button may always.
+  function check() {
+    var here = location.href, done, mine = [].map.call(document.querySelectorAll('script[type="module"][src]'), function (s) { return s.src.split('/').pop(); });
+    if (checking || unsupported || cover.classList.contains('gone')) return;
+    done = (history.state && history.state.refreshed) || [];
+    if (!asked && done.indexOf(mine.join()) >= 0) return;
+    checking = true;
+    // Past the browser's own store, and into it, so that the reload finds the new page there.
+    fetch(here, { cache: 'reload', signal: AbortSignal.timeout(4000) }).then(function (r) { return r.ok ? r.text() : ''; }).then(function (page) {
+      checking = false;
+      // The page of a hotel's network is not a new version.
+      if (unsupported || cover.classList.contains('gone') || page.indexOf('<title>Jetpack City</title>') < 0 || page.indexOf('type="module"') < 0) return;
+      // Another place was chosen meanwhile.
+      if (here !== location.href) { check(); return; }
+      if (mine.every(function (name) { return page.indexOf(name) >= 0; })) return;
+      // Where the browser does not take this note no page reloads by itself.
+      try { history.replaceState({ refreshed: done.concat(mine.join()) }, ''); } catch (_) { /* not allowed here */ }
+      if (!asked && !(history.state && history.state.refreshed && history.state.refreshed.indexOf(mine.join()) >= 0)) return;
+      // On a thin line the new page takes a while. Until then the old city must not go on and report a fault.
+      dispatchEvent(new Event('city:leave'));
+      status.textContent = 'There is a new version. Getting it…';
+      again.hidden = true;
+      location.reload();
+    }).catch(function () { checking = false; });
+  }
+  function wrong(e) {
+    if (e.target.tagName === 'SCRIPT') { tell('The game could not be loaded. Check your connection.', true); check(); }
+    else if (e.error instanceof SyntaxError) tell('This browser is too old for the game. Update it or try another one.');
+  }
+  // On a thin line the game may simply still be on its way. Only after much longer something is wrong.
+  late = setTimeout(function () {
+    status.textContent = 'This takes longer than usual. The game is still on its way.';
+    late = setTimeout(function () { tell('The game does not arrive. Check your connection.', true); check(); }, 40000);
+  }, 20000);
+  again.addEventListener('click', function () { asked = true; });
+  addEventListener('error', wrong, true);
+  addEventListener('city:asked', check);
+  addEventListener('vite:preloadError', check);
+  addEventListener('city:failed', check);
+  // From here on the game speaks for itself.
+  addEventListener('city:started', function (e) {
+    clearTimeout(late);
+    removeEventListener('error', wrong, true);
+    again.removeEventListener('click', retry);
+    unsupported = !!e.detail;
+    track.hidden = unsupported;
+    again.hidden = true;
+  }, { once: true });
+})();
+</script>
+
+<div id="hud">
+  <div id="spot">
+    <button id="mapopen" type="button" aria-label="Expand map" aria-expanded="false" aria-controls="bigmap"><canvas id="map" aria-hidden="true"></canvas><span><i>Expand map</i><svg><use href="#i-expand"/></svg></span></button>
+    <div>
+      <p id="street" hidden></p>
+      <p id="detail"></p>
+    </div>
+  </div>
+  <p id="pace"><span id="high" hidden></span><span id="speed">0</span><span id="unit">mph</span></p>
+  <ul id="keys">
+    <li data-ski="Glide" data-kick="Go" class="bike"><kbd>W</kbd>Pedal</li><li class="air"><kbd>W</kbd>Fly</li><li data-ski="Carve"><kbd>A</kbd><kbd>D</kbd>Steer</li><li class="bike"><kbd>S</kbd>Brake</li><li class="air"><kbd>Space</kbd>Up</li><li class="air"><kbd>Q</kbd>Down</li><li data-ski="Tuck" data-kick="Boost" class="bike"><kbd>Shift</kbd>Sprint</li><li class="air"><kbd>Shift</kbd>Faster</li><li data-ski="Jump" class="bike"><kbd>Space</kbd>Hop</li><li><kbd>V</kbd>View</li><li><kbd>N</kbd>Labels</li><li data-kick="Bike" class="bike trade"><kbd>K</kbd>Scooter</li><li class="bike"><kbd>J</kbd>Jetpack</li><li class="air"><kbd>J</kbd>Land</li><li class="more">Drag to look around</li>
+  </ul>
+  <p id="arrive" role="status"><strong></strong><span></span></p>
+  <div id="pads">
+    <button id="fly" aria-label="Jetpack"><svg><use href="#i-pack"/></svg><span>Fly</span></button>
+    <button data-ski="Jump" data-hold="hop" class="bike">Hop</button><button id="ring" class="bike" aria-label="Ring the bell"><svg><use href="#i-bell"/></svg></button>
+    <button data-hold="up" class="air big"><svg><use href="#i-up"/></svg>Up</button><button data-hold="down" class="air big">Down<svg><use href="#i-down"/></svg></button>
+  </div>
+  <button id="help" type="button" aria-label="How to play" aria-haspopup="dialog" aria-controls="how">?</button>
+</div>
+
+<nav id="bar" aria-label="Controls">
+  <div class="group">
+    <button id="where" data-tip="Ride another city" data-key="C"><span id="cityname">Seattle</span><svg><use href="#i-down"/></svg></button>
+    <button id="see" aria-label="Landmarks" aria-expanded="false" aria-controls="guide" data-tip="Landmarks" data-key="L"><svg><use href="#i-pin"/></svg><span>Landmarks</span></button>
+  </div>
+  <div class="group" id="tools">
+    <button hidden id="season"><svg><use href="#i-snow"/></svg><span>Winter</span></button>
+    <button id="light" data-tip="Time and weather" data-key="T"><svg><use href="#i-sun"/></svg><span>October afternoon</span></button>
+    <button id="seat" aria-label="View" data-tip="Change the view" data-key="V"><svg><use href="#i-bike"/></svg></button>
+    <button id="trade" aria-label="Ride a scooter" data-tip="Scooter" data-key="K"><svg><use href="#i-scooter"/></svg></button>
+    <button id="pack" aria-label="Jetpack" aria-pressed="false" data-tip="Jetpack" data-key="J"><svg><use href="#i-pack"/></svg></button>
+    <button id="names" aria-label="Labels" aria-pressed="true" data-tip="Labels" data-key="N"><svg><use href="#i-tag"/></svg></button>
+    <button id="sound" aria-label="Sound" data-tip="Sound" data-key="M"><svg><use href="#i-sound"/></svg></button>
+    <button id="bell" aria-label="Ring the bell" data-tip="Bell" data-key="B"><svg><use href="#i-bell"/></svg></button>
+    <button id="back" aria-label="Back to the street" data-tip="Back to the street" data-key="R"><svg><use href="#i-back"/></svg></button>
+    <button id="share" aria-label="Copy a link to this spot" data-tip="Copy link"><svg><use href="#i-link"/></svg></button>
+  </div>
+  <div class="group" id="more"><button id="menu" aria-label="More" aria-expanded="false" aria-controls="tools"><svg><use href="#i-more"/></svg></button></div>
+</nav>
+
+<aside id="guide" aria-label="Landmarks" hidden>
+  <header><h2 id="guidename">Landmarks</h2><button id="guideclose" class="quiet" aria-label="Close"><svg><use href="#i-close"/></svg></button></header>
+  <button id="tags" role="switch" aria-checked="true"><span>Show labels in the city</span><i></i></button>
+  <ul id="sights"></ul>
+  <footer id="guidefrom">From <a href="https://www.openstreetmap.org/" target="_blank" rel="noopener">OpenStreetMap</a> and <a href="https://en.wikipedia.org/" target="_blank" rel="noopener">Wikipedia</a></footer>
+  <p id="machine" hidden><span></span> <button hidden>Try full detail</button></p>
+</aside>
+
+<div id="panel" hidden>
+  <section role="dialog" aria-modal="true" aria-labelledby="ask">
+    <h2 id="ask" class="unseen">Where do you want to ride?</h2>
+    <form id="form">
+      <svg><use href="#i-search"/></svg>
+      <input id="search" type="search" placeholder="Search any city or address" autocomplete="off" spellcheck="false" enterkeyhint="go" aria-label="City, neighborhood or address">
+      <button id="close" type="button" aria-label="Close"><kbd>Esc</kbd><svg><use href="#i-close"/></svg></button>
+    </form>
+    <button id="add" class="row" type="button"><span class="tile"><svg><use href="#i-plus"/></svg></span><span><strong>Add your own city</strong><small>Give one prompt to your AI agent. It does all the work.</small></span><svg><use href="#i-right"/></svg></button>
+    <div id="body">
+      <p id="hint" role="status"></p>
+      <ul id="results"></ul>
+      <div id="popular">
+        <h3>Currently available</h3>
+        <ul id="ready"></ul>
+        <h3>Coming soon</h3>
+        <p class="fine">Early versions. You can ride them now.</p>
+        <ul id="cities"></ul>
+      </div>
+      <div id="adding" hidden>
+        <header><button id="addback" class="quiet" type="button" aria-label="Back to the cities"><svg><use href="#i-left"/></svg></button><h3>Add your own city</h3></header>
+        <p class="lead"><strong>Give one prompt to your AI agent. It does all the work.</strong> We expect nothing else from you. No coding, no design.</p>
+        <ol>
+          <li><label for="addcity">Type your city, region and country</label><input id="addcity" type="text" placeholder="Portland, Oregon, USA" autocomplete="off" spellcheck="false" maxlength="80"></li>
+          <li><strong>Copy this message for your agent</strong>
+            <pre id="prompt" tabindex="0" aria-label="Prompt for your agent">Add <span id="promptcity">&lt;city&gt;</span>. Clone https://github.com/dannomayernotabot/jetpack-city and follow cities/README.md, setup included.
+Check sights and ordinary streets against real photos and open data, and keep fixing until two fresh rounds find no obvious flaws.
+Do all the work yourself. Ask me only for a sign-in or my OK, then open a pull request.</pre>
+            <button id="addcopy" type="button" aria-live="polite">Copy prompt</button></li>
+          <li><strong>Paste it into any AI coding agent</strong><p>On your computer: Codex, Cursor, Claude Code, Gemini CLI, Copilot or any other. A plain chat can’t do it.</p></li>
+          <li class="done"><strong>That’s it, you’re done</strong><p>Your agent builds and tests the city, shows you pictures and asks for your OK before sending it to us from your free GitHub account.</p></li>
+        </ol>
+        <p class="fine"><a id="addguide" href="https://github.com/dannomayernotabot/jetpack-city/blob/main/cities/README.md" target="_blank" rel="noopener">See the guide your agent follows</a></p>
+      </div>
+    </div>
+  </section>
+</div>
+
+<dialog id="how" aria-labelledby="howtitle">
+  <section>
+    <header><h2 id="howtitle">How to play</h2><button id="howclose" class="quiet" aria-label="Close" autofocus><svg><use href="#i-close"/></svg></button></header>
+    <div id="lessons" tabindex="0" role="region" aria-label="Controls">
+      <footer>Made by <a href="https://danno.fyi" target="_blank" rel="noopener">Danno</a></footer>
+    </div>
+  </section>
+</dialog>
+
+<button id="tip" type="button" aria-live="polite" hidden>
+  <span></span>
+  <svg viewBox="0 0 132 48" aria-hidden="true">
+    <path stroke="#ffb21f" stroke-width="2" d="M7 16h24M13 10l-6 6 6 6m112-6h-24m18-6 6 6-6 6"/>
+    <g>
+      <circle cx="66" cy="16" r="10" fill="#ffb21f" fill-opacity=".2" stroke="#ffb21f" stroke-width="2"/>
+      <path fill="currentColor" stroke-width="2" d="M63 30V16a3 3 0 0 1 6 0v8a3.4 3.4 0 0 1 6 1 3.4 3.4 0 0 1 5 2q5-1 5 4v3q0 5-4 10H65l-10-12q-2-5 3-4l5 4Z"/>
+    </g>
+  </svg>
+</button>
+<p id="note" role="status"></p>
+<p id="credit"><a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">© OpenStreetMap</a><a href="https://docs.overturemaps.org/attribution/" target="_blank" rel="noopener">Overture</a><a href="https://openfreemap.org" target="_blank" rel="noopener">OpenFreeMap</a><a href="https://openmaptiles.org" target="_blank" rel="noopener">© OpenMapTiles</a><a href="https://github.com/tilezen/joerd/blob/master/docs/attribution.md" target="_blank" rel="noopener">Terrain</a><a href="https://mapterhorn.com/attribution" target="_blank" rel="noopener">© Mapterhorn</a><a href="https://www.usgs.gov/programs/national-geospatial-program/national-map" target="_blank" rel="noopener">USGS</a></p>
+</body>
+</html>
